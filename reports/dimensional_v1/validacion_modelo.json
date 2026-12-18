@@ -1,0 +1,1167 @@
+{
+  "version": "dimensional_v1",
+  "delivery_id": "de75201d1a9c98e71e0a40e37c745ea1afa5b4c827e08d241b3da6d993df34b7",
+  "controles": [
+    {
+      "control": "dim_cuenta: recreación estable",
+      "cumple": true
+    },
+    {
+      "control": "dim_producto: recreación estable",
+      "cumple": true
+    },
+    {
+      "control": "dim_asesor: recreación estable",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_inicio: recreación estable",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_cierre: recreación estable",
+      "cumple": true
+    },
+    {
+      "control": "fact_oportunidades: recreación estable",
+      "cumple": true
+    },
+    {
+      "control": "dim_cuenta: clave completa y única",
+      "cumple": true
+    },
+    {
+      "control": "dim_producto: clave completa y única",
+      "cumple": true
+    },
+    {
+      "control": "dim_asesor: clave completa y única",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_inicio: clave completa y única",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_cierre: clave completa y única",
+      "cumple": true
+    },
+    {
+      "control": "fact_oportunidades: clave completa y única",
+      "cumple": true
+    },
+    {
+      "control": "Cuenta técnica: miembro único",
+      "cumple": true
+    },
+    {
+      "control": "Cuenta técnica: indicador explícito",
+      "cumple": true
+    },
+    {
+      "control": "Cuenta técnica: sin atributos empresariales inventados",
+      "cumple": true
+    },
+    {
+      "control": "Cuentas de origen conservadas",
+      "cumple": true
+    },
+    {
+      "control": "Hecho: conjunto de identificadores",
+      "cumple": true
+    },
+    {
+      "control": "Hecho: mismas filas",
+      "cumple": true
+    },
+    {
+      "control": "dim_cuenta: referencias completas",
+      "cumple": true
+    },
+    {
+      "control": "dim_cuenta: conservación tras JOIN",
+      "cumple": true
+    },
+    {
+      "control": "dim_producto: referencias completas",
+      "cumple": true
+    },
+    {
+      "control": "dim_producto: conservación tras JOIN",
+      "cumple": true
+    },
+    {
+      "control": "dim_asesor: referencias completas",
+      "cumple": true
+    },
+    {
+      "control": "dim_asesor: conservación tras JOIN",
+      "cumple": true
+    },
+    {
+      "control": "inicio: ausencias de fecha conservadas",
+      "cumple": true
+    },
+    {
+      "control": "inicio: referencias informadas válidas",
+      "cumple": true
+    },
+    {
+      "control": "inicio: clave corresponde a fecha original",
+      "cumple": true
+    },
+    {
+      "control": "inicio: fecha original conservada",
+      "cumple": true
+    },
+    {
+      "control": "cierre: ausencias de fecha conservadas",
+      "cumple": true
+    },
+    {
+      "control": "cierre: referencias informadas válidas",
+      "cumple": true
+    },
+    {
+      "control": "cierre: clave corresponde a fecha original",
+      "cumple": true
+    },
+    {
+      "control": "cierre: fecha original conservada",
+      "cumple": true
+    },
+    {
+      "control": "Cuenta: sustitución técnica limitada a NULL",
+      "cumple": true
+    },
+    {
+      "control": "Hecho: product conservado",
+      "cumple": true
+    },
+    {
+      "control": "Hecho: sales_agent conservado",
+      "cumple": true
+    },
+    {
+      "control": "Hecho: deal_stage conservado",
+      "cumple": true
+    },
+    {
+      "control": "Hecho: valor individual conservado",
+      "cumple": true
+    },
+    {
+      "control": "Estado: banderas coherentes",
+      "cumple": true
+    },
+    {
+      "control": "Cuenta desconocida: conteo conservado",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_inicio: fecha completa única y continua",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_inicio: claves AAAAMMDD",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_cierre: fecha completa única y continua",
+      "cumple": true
+    },
+    {
+      "control": "dim_fecha_cierre: claves AAAAMMDD",
+      "cumple": true
+    },
+    {
+      "control": "Calendarios de roles equivalentes",
+      "cumple": true
+    },
+    {
+      "control": "inicio: filtro calendario conserva solo fechadas",
+      "cumple": true
+    },
+    {
+      "control": "cierre: filtro calendario conserva solo fechadas",
+      "cumple": true
+    },
+    {
+      "control": "Intersección de roles: conjunto correcto",
+      "cumple": true
+    },
+    {
+      "control": "Global: total oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Global: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Global: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Global: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Global: valor ganado",
+      "cumple": true
+    },
+    {
+      "control": "Global: tasa ganancia",
+      "cumple": true
+    },
+    {
+      "control": "Global: valor medio",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: filas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: filas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: filas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: filas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: filas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: filas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: filas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas West: filas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas West: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "oficinas West: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas West: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas Central: filas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas Central: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "oficinas Central: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas Central: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas East: filas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas East: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "oficinas East: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas East: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores retail: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores retail: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores retail: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores retail: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores technology: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores technology: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores technology: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores technology: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores medical: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores medical: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores medical: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores medical: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores software: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores software: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores software: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores software: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores finance: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores finance: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores finance: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores finance: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores marketing: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores marketing: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores marketing: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores marketing: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores entertainment: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores entertainment: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores entertainment: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores entertainment: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores telecommunications: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores telecommunications: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores telecommunications: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores telecommunications: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores services: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores services: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores services: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores services: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores employment: filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores employment: valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores employment: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores employment: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "sectores : filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores : valor Won",
+      "cumple": true
+    },
+    {
+      "control": "sectores : ganadas",
+      "cumple": true
+    },
+    {
+      "control": "sectores : perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-01-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-01-01: valor",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-04-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-04-01: valor",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-07-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-07-01: valor",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-10-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "Trimestre 2017-10-01: valor",
+      "cumple": true
+    }
+  ],
+  "fallidos": 0,
+  "conteos": {
+    "dim_cuenta": 86,
+    "dim_producto": 7,
+    "dim_asesor": 35,
+    "dim_fecha_inicio": 731,
+    "dim_fecha_cierre": 731,
+    "fact_oportunidades": 8800
+  },
+  "valor_ganado": "10005534.00",
+  "calendario_dias": 731,
+  "ausencias_fecha_inicio": 500,
+  "ausencias_fecha_cierre": 2089,
+  "cuentas_tecnicas_en_hecho": 1425,
+  "vistas_recreadas_sin_cambio": true,
+  "contraste_comercial": "Notebook 07; resultados globales y segmentados conciliados",
+  "dax_ejecutado_en_power_bi": false
+}

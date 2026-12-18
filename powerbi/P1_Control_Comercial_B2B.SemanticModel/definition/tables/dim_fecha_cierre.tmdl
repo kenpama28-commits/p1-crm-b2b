@@ -1,0 +1,106 @@
+table dim_fecha_cierre
+	lineageTag: 949a30ff-3d61-4e1d-9640-ed65c67f574a
+
+	column fecha_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9e5c69de-c3d3-4159-95f2-c19596954deb
+		summarizeBy: none
+		sourceColumn: fecha_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e5571dbf-0728-463a-936a-378590ce5cc1
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variación
+			isDefault
+			relationship: 935b2627-35c6-4fad-a08f-af167e2177b6
+			defaultHierarchy: LocalDateTable_b82dbb78-232d-4709-8732-8946e68d05cc.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 7a5ef0e6-73ff-4cd7-981e-1fe1ae46f7ab
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column trimestre
+		dataType: int64
+		formatString: 0
+		lineageTag: 38f0bd27-0be2-46b1-9c82-734803eeb98b
+		summarizeBy: none
+		sourceColumn: trimestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: a1cf6233-d845-4a46-9893-8cd37fe5a48f
+		summarizeBy: none
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column dia
+		dataType: int64
+		formatString: 0
+		lineageTag: 9189c54e-cea1-4771-a4ff-b12295d2538a
+		summarizeBy: none
+		sourceColumn: dia
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes_nombre
+		dataType: string
+		lineageTag: fcfc0b4a-430a-4616-bd08-cafba2be90ac
+		summarizeBy: none
+		sourceColumn: mes_nombre
+		sortByColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_mes
+		dataType: string
+		lineageTag: 6e62f56d-e143-4d15-aca6-61f99e708f64
+		summarizeBy: none
+		sourceColumn: anio_mes
+		sortByColumn: anio_mes_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_mes_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 44c8cc1a-da15-42b3-97d2-1bc89017af7c
+		summarizeBy: none
+		sourceColumn: anio_mes_key
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_fecha_cierre = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("127.0.0.1:55433", "p1_crm_b2b"),
+				    bi_p1_dim_fecha_cierre = Origen{[Schema="bi_p1",Item="dim_fecha_cierre"]}[Data]
+				in
+				    bi_p1_dim_fecha_cierre
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

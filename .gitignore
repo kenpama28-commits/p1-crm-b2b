@@ -1,0 +1,22 @@
+# Entorno e infraestructura privada
+.venv/
+.local/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Configuración personal y caché de Power BI
+**/.pbi/
+*.pbix.lock
+*.pbip.bak
+# Archivos temporales y copias de trabajo
+~$*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+/data/raw/downloaded/
+/reports/01_perfilado_inicial.txt

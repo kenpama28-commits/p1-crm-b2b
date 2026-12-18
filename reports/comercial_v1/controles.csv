@@ -1,0 +1,467 @@
+control,cumple
+Global: oportunidades,True
+Global: ganadas,True
+Global: perdidas,True
+Global: abiertas,True
+Global: valor_ganado,True
+Global: tasa_ganancia_cerradas_pct,True
+Global: proporción Won,True
+Global: media Won,True
+Global: cuentas ausentes,True
+Global: porcentaje cuenta ausente en abiertas,True
+Etapa Engaging,True
+Participación etapa Engaging,True
+Engaging: sin_cuenta,True
+Engaging: sin_fecha_cierre,True
+Engaging: sin_valor_cierre,True
+Etapa Lost,True
+Participación etapa Lost,True
+Lost: sin_cuenta,True
+Lost: sin_fecha_cierre,True
+Lost: sin_valor_cierre,True
+Etapa Prospecting,True
+Participación etapa Prospecting,True
+Prospecting: sin_cuenta,True
+Prospecting: sin_fecha_cierre,True
+Prospecting: sin_valor_cierre,True
+Etapa Won,True
+Participación etapa Won,True
+Won: sin_cuenta,True
+Won: sin_fecha_cierre,True
+Won: sin_valor_cierre,True
+productos: cobertura maestro,True
+productos GTX Pro: oportunidades,True
+productos GTX Pro: ganadas,True
+productos GTX Pro: perdidas,True
+productos GTX Pro: abiertas,True
+productos GTX Pro: valor_ganado,True
+productos GTX Pro: tasa_ganancia_cerradas_pct,True
+GTX Pro: media Won,True
+GTX Pro: participación de valor,True
+GTX Pro: ranking,True
+productos GTX Plus Pro: oportunidades,True
+productos GTX Plus Pro: ganadas,True
+productos GTX Plus Pro: perdidas,True
+productos GTX Plus Pro: abiertas,True
+productos GTX Plus Pro: valor_ganado,True
+productos GTX Plus Pro: tasa_ganancia_cerradas_pct,True
+GTX Plus Pro: media Won,True
+GTX Plus Pro: participación de valor,True
+GTX Plus Pro: ranking,True
+productos MG Advanced: oportunidades,True
+productos MG Advanced: ganadas,True
+productos MG Advanced: perdidas,True
+productos MG Advanced: abiertas,True
+productos MG Advanced: valor_ganado,True
+productos MG Advanced: tasa_ganancia_cerradas_pct,True
+MG Advanced: media Won,True
+MG Advanced: participación de valor,True
+MG Advanced: ranking,True
+productos GTX Plus Basic: oportunidades,True
+productos GTX Plus Basic: ganadas,True
+productos GTX Plus Basic: perdidas,True
+productos GTX Plus Basic: abiertas,True
+productos GTX Plus Basic: valor_ganado,True
+productos GTX Plus Basic: tasa_ganancia_cerradas_pct,True
+GTX Plus Basic: media Won,True
+GTX Plus Basic: participación de valor,True
+GTX Plus Basic: ranking,True
+productos GTX Basic: oportunidades,True
+productos GTX Basic: ganadas,True
+productos GTX Basic: perdidas,True
+productos GTX Basic: abiertas,True
+productos GTX Basic: valor_ganado,True
+productos GTX Basic: tasa_ganancia_cerradas_pct,True
+GTX Basic: media Won,True
+GTX Basic: participación de valor,True
+GTX Basic: ranking,True
+productos GTK 500: oportunidades,True
+productos GTK 500: ganadas,True
+productos GTK 500: perdidas,True
+productos GTK 500: abiertas,True
+productos GTK 500: valor_ganado,True
+productos GTK 500: tasa_ganancia_cerradas_pct,True
+GTK 500: media Won,True
+GTK 500: participación de valor,True
+GTK 500: ranking,True
+productos MG Special: oportunidades,True
+productos MG Special: ganadas,True
+productos MG Special: perdidas,True
+productos MG Special: abiertas,True
+productos MG Special: valor_ganado,True
+productos MG Special: tasa_ganancia_cerradas_pct,True
+MG Special: media Won,True
+MG Special: participación de valor,True
+MG Special: ranking,True
+asesores: cobertura maestro,True
+asesores Darcel Schlecht: oportunidades,True
+asesores Darcel Schlecht: ganadas,True
+asesores Darcel Schlecht: perdidas,True
+asesores Darcel Schlecht: abiertas,True
+asesores Darcel Schlecht: valor_ganado,True
+asesores Darcel Schlecht: tasa_ganancia_cerradas_pct,True
+Darcel Schlecht: ranking,True
+asesores Vicki Laflamme: oportunidades,True
+asesores Vicki Laflamme: ganadas,True
+asesores Vicki Laflamme: perdidas,True
+asesores Vicki Laflamme: abiertas,True
+asesores Vicki Laflamme: valor_ganado,True
+asesores Vicki Laflamme: tasa_ganancia_cerradas_pct,True
+Vicki Laflamme: ranking,True
+asesores Kary Hendrixson: oportunidades,True
+asesores Kary Hendrixson: ganadas,True
+asesores Kary Hendrixson: perdidas,True
+asesores Kary Hendrixson: abiertas,True
+asesores Kary Hendrixson: valor_ganado,True
+asesores Kary Hendrixson: tasa_ganancia_cerradas_pct,True
+Kary Hendrixson: ranking,True
+asesores Cassey Cress: oportunidades,True
+asesores Cassey Cress: ganadas,True
+asesores Cassey Cress: perdidas,True
+asesores Cassey Cress: abiertas,True
+asesores Cassey Cress: valor_ganado,True
+asesores Cassey Cress: tasa_ganancia_cerradas_pct,True
+Cassey Cress: ranking,True
+asesores Donn Cantrell: oportunidades,True
+asesores Donn Cantrell: ganadas,True
+asesores Donn Cantrell: perdidas,True
+asesores Donn Cantrell: abiertas,True
+asesores Donn Cantrell: valor_ganado,True
+asesores Donn Cantrell: tasa_ganancia_cerradas_pct,True
+Donn Cantrell: ranking,True
+asesores Reed Clapper: oportunidades,True
+asesores Reed Clapper: ganadas,True
+asesores Reed Clapper: perdidas,True
+asesores Reed Clapper: abiertas,True
+asesores Reed Clapper: valor_ganado,True
+asesores Reed Clapper: tasa_ganancia_cerradas_pct,True
+Reed Clapper: ranking,True
+asesores Zane Levy: oportunidades,True
+asesores Zane Levy: ganadas,True
+asesores Zane Levy: perdidas,True
+asesores Zane Levy: abiertas,True
+asesores Zane Levy: valor_ganado,True
+asesores Zane Levy: tasa_ganancia_cerradas_pct,True
+Zane Levy: ranking,True
+asesores Corliss Cosme: oportunidades,True
+asesores Corliss Cosme: ganadas,True
+asesores Corliss Cosme: perdidas,True
+asesores Corliss Cosme: abiertas,True
+asesores Corliss Cosme: valor_ganado,True
+asesores Corliss Cosme: tasa_ganancia_cerradas_pct,True
+Corliss Cosme: ranking,True
+asesores James Ascencio: oportunidades,True
+asesores James Ascencio: ganadas,True
+asesores James Ascencio: perdidas,True
+asesores James Ascencio: abiertas,True
+asesores James Ascencio: valor_ganado,True
+asesores James Ascencio: tasa_ganancia_cerradas_pct,True
+James Ascencio: ranking,True
+asesores Daniell Hammack: oportunidades,True
+asesores Daniell Hammack: ganadas,True
+asesores Daniell Hammack: perdidas,True
+asesores Daniell Hammack: abiertas,True
+asesores Daniell Hammack: valor_ganado,True
+asesores Daniell Hammack: tasa_ganancia_cerradas_pct,True
+Daniell Hammack: ranking,True
+asesores Maureen Marcano: oportunidades,True
+asesores Maureen Marcano: ganadas,True
+asesores Maureen Marcano: perdidas,True
+asesores Maureen Marcano: abiertas,True
+asesores Maureen Marcano: valor_ganado,True
+asesores Maureen Marcano: tasa_ganancia_cerradas_pct,True
+Maureen Marcano: ranking,True
+asesores Gladys Colclough: oportunidades,True
+asesores Gladys Colclough: ganadas,True
+asesores Gladys Colclough: perdidas,True
+asesores Gladys Colclough: abiertas,True
+asesores Gladys Colclough: valor_ganado,True
+asesores Gladys Colclough: tasa_ganancia_cerradas_pct,True
+Gladys Colclough: ranking,True
+asesores Markita Hansen: oportunidades,True
+asesores Markita Hansen: ganadas,True
+asesores Markita Hansen: perdidas,True
+asesores Markita Hansen: abiertas,True
+asesores Markita Hansen: valor_ganado,True
+asesores Markita Hansen: tasa_ganancia_cerradas_pct,True
+Markita Hansen: ranking,True
+asesores Kami Bicknell: oportunidades,True
+asesores Kami Bicknell: ganadas,True
+asesores Kami Bicknell: perdidas,True
+asesores Kami Bicknell: abiertas,True
+asesores Kami Bicknell: valor_ganado,True
+asesores Kami Bicknell: tasa_ganancia_cerradas_pct,True
+Kami Bicknell: ranking,True
+asesores Marty Freudenburg: oportunidades,True
+asesores Marty Freudenburg: ganadas,True
+asesores Marty Freudenburg: perdidas,True
+asesores Marty Freudenburg: abiertas,True
+asesores Marty Freudenburg: valor_ganado,True
+asesores Marty Freudenburg: tasa_ganancia_cerradas_pct,True
+Marty Freudenburg: ranking,True
+asesores Elease Gluck: oportunidades,True
+asesores Elease Gluck: ganadas,True
+asesores Elease Gluck: perdidas,True
+asesores Elease Gluck: abiertas,True
+asesores Elease Gluck: valor_ganado,True
+asesores Elease Gluck: tasa_ganancia_cerradas_pct,True
+Elease Gluck: ranking,True
+asesores Jonathan Berthelot: oportunidades,True
+asesores Jonathan Berthelot: ganadas,True
+asesores Jonathan Berthelot: perdidas,True
+asesores Jonathan Berthelot: abiertas,True
+asesores Jonathan Berthelot: valor_ganado,True
+asesores Jonathan Berthelot: tasa_ganancia_cerradas_pct,True
+Jonathan Berthelot: ranking,True
+asesores Anna Snelling: oportunidades,True
+asesores Anna Snelling: ganadas,True
+asesores Anna Snelling: perdidas,True
+asesores Anna Snelling: abiertas,True
+asesores Anna Snelling: valor_ganado,True
+asesores Anna Snelling: tasa_ganancia_cerradas_pct,True
+Anna Snelling: ranking,True
+asesores Hayden Neloms: oportunidades,True
+asesores Hayden Neloms: ganadas,True
+asesores Hayden Neloms: perdidas,True
+asesores Hayden Neloms: abiertas,True
+asesores Hayden Neloms: valor_ganado,True
+asesores Hayden Neloms: tasa_ganancia_cerradas_pct,True
+Hayden Neloms: ranking,True
+asesores Boris Faz: oportunidades,True
+asesores Boris Faz: ganadas,True
+asesores Boris Faz: perdidas,True
+asesores Boris Faz: abiertas,True
+asesores Boris Faz: valor_ganado,True
+asesores Boris Faz: tasa_ganancia_cerradas_pct,True
+Boris Faz: ranking,True
+asesores Rosalina Dieter: oportunidades,True
+asesores Rosalina Dieter: ganadas,True
+asesores Rosalina Dieter: perdidas,True
+asesores Rosalina Dieter: abiertas,True
+asesores Rosalina Dieter: valor_ganado,True
+asesores Rosalina Dieter: tasa_ganancia_cerradas_pct,True
+Rosalina Dieter: ranking,True
+asesores Rosie Papadopoulos: oportunidades,True
+asesores Rosie Papadopoulos: ganadas,True
+asesores Rosie Papadopoulos: perdidas,True
+asesores Rosie Papadopoulos: abiertas,True
+asesores Rosie Papadopoulos: valor_ganado,True
+asesores Rosie Papadopoulos: tasa_ganancia_cerradas_pct,True
+Rosie Papadopoulos: ranking,True
+asesores Cecily Lampkin: oportunidades,True
+asesores Cecily Lampkin: ganadas,True
+asesores Cecily Lampkin: perdidas,True
+asesores Cecily Lampkin: abiertas,True
+asesores Cecily Lampkin: valor_ganado,True
+asesores Cecily Lampkin: tasa_ganancia_cerradas_pct,True
+Cecily Lampkin: ranking,True
+asesores Moses Frase: oportunidades,True
+asesores Moses Frase: ganadas,True
+asesores Moses Frase: perdidas,True
+asesores Moses Frase: abiertas,True
+asesores Moses Frase: valor_ganado,True
+asesores Moses Frase: tasa_ganancia_cerradas_pct,True
+Moses Frase: ranking,True
+asesores Garret Kinder: oportunidades,True
+asesores Garret Kinder: ganadas,True
+asesores Garret Kinder: perdidas,True
+asesores Garret Kinder: abiertas,True
+asesores Garret Kinder: valor_ganado,True
+asesores Garret Kinder: tasa_ganancia_cerradas_pct,True
+Garret Kinder: ranking,True
+asesores Lajuana Vencill: oportunidades,True
+asesores Lajuana Vencill: ganadas,True
+asesores Lajuana Vencill: perdidas,True
+asesores Lajuana Vencill: abiertas,True
+asesores Lajuana Vencill: valor_ganado,True
+asesores Lajuana Vencill: tasa_ganancia_cerradas_pct,True
+Lajuana Vencill: ranking,True
+asesores Versie Hillebrand: oportunidades,True
+asesores Versie Hillebrand: ganadas,True
+asesores Versie Hillebrand: perdidas,True
+asesores Versie Hillebrand: abiertas,True
+asesores Versie Hillebrand: valor_ganado,True
+asesores Versie Hillebrand: tasa_ganancia_cerradas_pct,True
+Versie Hillebrand: ranking,True
+asesores Niesha Huffines: oportunidades,True
+asesores Niesha Huffines: ganadas,True
+asesores Niesha Huffines: perdidas,True
+asesores Niesha Huffines: abiertas,True
+asesores Niesha Huffines: valor_ganado,True
+asesores Niesha Huffines: tasa_ganancia_cerradas_pct,True
+Niesha Huffines: ranking,True
+asesores Wilburn Farren: oportunidades,True
+asesores Wilburn Farren: ganadas,True
+asesores Wilburn Farren: perdidas,True
+asesores Wilburn Farren: abiertas,True
+asesores Wilburn Farren: valor_ganado,True
+asesores Wilburn Farren: tasa_ganancia_cerradas_pct,True
+Wilburn Farren: ranking,True
+asesores Violet Mclelland: oportunidades,True
+asesores Violet Mclelland: ganadas,True
+asesores Violet Mclelland: perdidas,True
+asesores Violet Mclelland: abiertas,True
+asesores Violet Mclelland: valor_ganado,True
+asesores Violet Mclelland: tasa_ganancia_cerradas_pct,True
+Violet Mclelland: ranking,True
+asesores Carl Lin: oportunidades,True
+asesores Carl Lin: ganadas,True
+asesores Carl Lin: perdidas,True
+asesores Carl Lin: abiertas,True
+asesores Carl Lin: valor_ganado,True
+asesores Carl Lin: tasa_ganancia_cerradas_pct,True
+Carl Lin: ranking,True
+asesores Carol Thompson: oportunidades,True
+asesores Carol Thompson: ganadas,True
+asesores Carol Thompson: perdidas,True
+asesores Carol Thompson: abiertas,True
+asesores Carol Thompson: valor_ganado,True
+asesores Carol Thompson: tasa_ganancia_cerradas_pct,True
+Carol Thompson: ranking,True
+asesores Elizabeth Anderson: oportunidades,True
+asesores Elizabeth Anderson: ganadas,True
+asesores Elizabeth Anderson: perdidas,True
+asesores Elizabeth Anderson: abiertas,True
+asesores Elizabeth Anderson: valor_ganado,True
+asesores Elizabeth Anderson: tasa_ganancia_cerradas_pct,True
+Elizabeth Anderson: ranking,True
+asesores Mei-Mei Johns: oportunidades,True
+asesores Mei-Mei Johns: ganadas,True
+asesores Mei-Mei Johns: perdidas,True
+asesores Mei-Mei Johns: abiertas,True
+asesores Mei-Mei Johns: valor_ganado,True
+asesores Mei-Mei Johns: tasa_ganancia_cerradas_pct,True
+Mei-Mei Johns: ranking,True
+asesores Natalya Ivanova: oportunidades,True
+asesores Natalya Ivanova: ganadas,True
+asesores Natalya Ivanova: perdidas,True
+asesores Natalya Ivanova: abiertas,True
+asesores Natalya Ivanova: valor_ganado,True
+asesores Natalya Ivanova: tasa_ganancia_cerradas_pct,True
+Natalya Ivanova: ranking,True
+Oficina West: oportunidades,True
+Oficina West: ganadas,True
+Oficina West: perdidas,True
+Oficina West: abiertas,True
+Oficina West: valor_ganado,True
+Oficina West: tasa_ganancia_cerradas_pct,True
+Oficina Central: oportunidades,True
+Oficina Central: ganadas,True
+Oficina Central: perdidas,True
+Oficina Central: abiertas,True
+Oficina Central: valor_ganado,True
+Oficina Central: tasa_ganancia_cerradas_pct,True
+Oficina East: oportunidades,True
+Oficina East: ganadas,True
+Oficina East: perdidas,True
+Oficina East: abiertas,True
+Oficina East: valor_ganado,True
+Oficina East: tasa_ganancia_cerradas_pct,True
+Sector retail: oportunidades,True
+Sector retail: ganadas,True
+Sector retail: perdidas,True
+Sector retail: abiertas,True
+Sector retail: valor_ganado,True
+Sector retail: tasa_ganancia_cerradas_pct,True
+Sector technology: oportunidades,True
+Sector technology: ganadas,True
+Sector technology: perdidas,True
+Sector technology: abiertas,True
+Sector technology: valor_ganado,True
+Sector technology: tasa_ganancia_cerradas_pct,True
+Sector medical: oportunidades,True
+Sector medical: ganadas,True
+Sector medical: perdidas,True
+Sector medical: abiertas,True
+Sector medical: valor_ganado,True
+Sector medical: tasa_ganancia_cerradas_pct,True
+Sector software: oportunidades,True
+Sector software: ganadas,True
+Sector software: perdidas,True
+Sector software: abiertas,True
+Sector software: valor_ganado,True
+Sector software: tasa_ganancia_cerradas_pct,True
+Sector finance: oportunidades,True
+Sector finance: ganadas,True
+Sector finance: perdidas,True
+Sector finance: abiertas,True
+Sector finance: valor_ganado,True
+Sector finance: tasa_ganancia_cerradas_pct,True
+Sector marketing: oportunidades,True
+Sector marketing: ganadas,True
+Sector marketing: perdidas,True
+Sector marketing: abiertas,True
+Sector marketing: valor_ganado,True
+Sector marketing: tasa_ganancia_cerradas_pct,True
+Sector entertainment: oportunidades,True
+Sector entertainment: ganadas,True
+Sector entertainment: perdidas,True
+Sector entertainment: abiertas,True
+Sector entertainment: valor_ganado,True
+Sector entertainment: tasa_ganancia_cerradas_pct,True
+Sector telecommunications: oportunidades,True
+Sector telecommunications: ganadas,True
+Sector telecommunications: perdidas,True
+Sector telecommunications: abiertas,True
+Sector telecommunications: valor_ganado,True
+Sector telecommunications: tasa_ganancia_cerradas_pct,True
+Sector services: oportunidades,True
+Sector services: ganadas,True
+Sector services: perdidas,True
+Sector services: abiertas,True
+Sector services: valor_ganado,True
+Sector services: tasa_ganancia_cerradas_pct,True
+Sector employment: oportunidades,True
+Sector employment: ganadas,True
+Sector employment: perdidas,True
+Sector employment: abiertas,True
+Sector employment: valor_ganado,True
+Sector employment: tasa_ganancia_cerradas_pct,True
+Sector nan: oportunidades,True
+Sector nan: ganadas,True
+Sector nan: perdidas,True
+Sector nan: abiertas,True
+Sector nan: valor_ganado,True
+Sector nan: tasa_ganancia_cerradas_pct,True
+2017-01-01: ganadas,True
+2017-01-01: perdidas,True
+2017-01-01: valor_ganado,True
+2017-01-01: tasa_ganancia_cerradas_pct,True
+2017-01-01: cerradas,True
+2017-01-01: cobertura fechas,True
+2017-01-01: variación,True
+2017-04-01: ganadas,True
+2017-04-01: perdidas,True
+2017-04-01: valor_ganado,True
+2017-04-01: tasa_ganancia_cerradas_pct,True
+2017-04-01: cerradas,True
+2017-04-01: cobertura fechas,True
+2017-04-01: variación,True
+2017-07-01: ganadas,True
+2017-07-01: perdidas,True
+2017-07-01: valor_ganado,True
+2017-07-01: tasa_ganancia_cerradas_pct,True
+2017-07-01: cerradas,True
+2017-07-01: cobertura fechas,True
+2017-07-01: variación,True
+2017-10-01: ganadas,True
+2017-10-01: perdidas,True
+2017-10-01: valor_ganado,True
+2017-10-01: tasa_ganancia_cerradas_pct,True
+2017-10-01: cerradas,True
+2017-10-01: cobertura fechas,True
+2017-10-01: variación,True
+Duración Lost,True
+Duración Won,True
+productos: conservación total filas,True
+productos: conservación valor,True
+asesores: conservación total filas,True
+asesores: conservación valor,True
+oficinas: conservación total filas,True
+oficinas: conservación valor,True
+sectores: conservación total filas,True
+sectores: conservación valor,True
+Trimestres: conservación cerradas,True
+Trimestres: conservación valor,True
+Ciclo: cobertura cerradas,True
+Tasa sin denominador: no aplicable,True

@@ -1,0 +1,58 @@
+{
+  "evidence_type": "live_desktop_observation",
+  "method": "Power BI Desktop: inspección de páginas renderizadas, tarjetas, matriz y segmentadores",
+  "cases": [
+    {
+      "case": "Resumen sin filtros",
+      "observed": {
+        "oportunidades": 8800,
+        "ganadas": 4238,
+        "perdidas": 2473,
+        "abiertas": 2089,
+        "valor_ganado": 10005534.0,
+        "tasa_ganancia_cerradas_pct": 63.15,
+        "valor_medio_ganado": 2360.91
+      }
+    },
+    {
+      "case": "Resumen: GTX Pro",
+      "observed": {
+        "oportunidades": 1480,
+        "ganadas": 729,
+        "perdidas": 418,
+        "abiertas": 333,
+        "valor_ganado": 3510578.0,
+        "tasa_ganancia_cerradas_pct": 63.56,
+        "valor_medio_ganado": 4815.61
+      }
+    },
+    {
+      "case": "Cierres: junio de 2017",
+      "observed": {
+        "ganadas": 531,
+        "perdidas": 110,
+        "valor_ganado": 1338466.0,
+        "tasa_ganancia_cerradas_pct": 82.84
+      }
+    },
+    {
+      "case": "Cierres: total 2017",
+      "observed": {
+        "ganadas": 4238,
+        "perdidas": 2473,
+        "valor_ganado": 10005534.0,
+        "tasa_ganancia_cerradas_pct": 63.15
+      }
+    },
+    {
+      "case": "Cierres: segundo trimestre 2017",
+      "observed": {
+        "ganadas": 1254,
+        "perdidas": 778,
+        "valor_ganado": 3086111.0,
+        "tasa_ganancia_cerradas_pct": 61.71
+      }
+    }
+  ],
+  "scope": "Verificaciones locales de la copia importada. No acredita una actualización del origen ni validación en Power BI Service."
+}

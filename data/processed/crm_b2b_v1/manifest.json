@@ -1,0 +1,78 @@
+{
+  "archivos": [
+    {
+      "archivo": "accounts.csv",
+      "filas": 85,
+      "sha256": "d31f130afc29ae0405f6eeb52c11d949477af3adcac678339f5313e4704281ce"
+    },
+    {
+      "archivo": "data_dictionary.csv",
+      "filas": 21,
+      "sha256": "63ef4f284980ed75526f1f5bab25846e8ba75107ff7d877f151e2021ba355141"
+    },
+    {
+      "archivo": "products.csv",
+      "filas": 7,
+      "sha256": "5fb985638d44d53fa3b36276372dd9f5c3d1897a85822c92668e1b47f43167c5"
+    },
+    {
+      "archivo": "sales_pipeline.csv",
+      "filas": 8800,
+      "sha256": "df4993c3b3ce1c50d72604975cb042a4308f27972c9fc83a1132dda7835c46cb"
+    },
+    {
+      "archivo": "sales_teams.csv",
+      "filas": 35,
+      "sha256": "e97c6d82adc829c2d340f44425b05f0fd50f07e55d60414889e7630bef6da531"
+    }
+  ],
+  "formato": {
+    "columnas": "idénticas a la fuente",
+    "delimiter": ",",
+    "encoding": "UTF-8",
+    "line_terminator": "LF"
+  },
+  "hashes_fuente": {
+    "accounts.csv": "e5242324768a563fc632cddfed49a29acbbf2892b8a3c6453cc9650de9ae0358",
+    "data_dictionary.csv": "22b34e498d07e3d7f322afdbf81d70a5dc0a389792944e50ca2af86a3597f0af",
+    "products.csv": "7c1c8cbbdb6d4c286902e1985eeb529a36366d6a43f43cd4a93c4b1da2a6eb84",
+    "sales_pipeline.csv": "825ce8f6c32d4009548b468df3173d55a46fd73f2531f532c5459371dc52adf2",
+    "sales_teams.csv": "aeff1272ebe196f5a27e3fc0578aa27abf48ed9ae461aa344fb95990e5ad8bd1"
+  },
+  "identificador_entrega": "de75201d1a9c98e71e0a40e37c745ea1afa5b4c827e08d241b3da6d993df34b7",
+  "limites": [
+    "Moneda de close_value y sales_price sin confirmación expresa",
+    "Ausencias conservadas; cuenta en abiertas pendiente de política definitiva",
+    "Capa CSV normalizada; modelo SQL y extensiones sintéticas pendientes"
+  ],
+  "naturaleza": "Datos públicos de empresa ficticia; normalización R01/R02, sin extensión sintética",
+  "origen_relativo": "data/raw",
+  "reglas": [
+    {
+      "anterior": "GTXPro",
+      "campo": "product",
+      "canonico": "GTX Pro",
+      "clave": "opportunity_id",
+      "regla": "R01",
+      "tabla": "sales_pipeline",
+      "version": "1.0.0"
+    },
+    {
+      "anterior": "technolgy",
+      "campo": "sector",
+      "canonico": "technology",
+      "clave": "account",
+      "regla": "R02",
+      "tabla": "accounts",
+      "version": "1.0.0"
+    }
+  ],
+  "validacion": {
+    "controles": 55,
+    "fallidos": 0,
+    "unidad": "unidad de la fuente no confirmada",
+    "valor_ganado": "10005534"
+  },
+  "version": "crm_b2b_v1",
+  "version_proceso": "1.0.0"
+}

@@ -1,0 +1,11 @@
+DEFINE
+ MEASURE fact_oportunidades[Oportunidades] = COALESCE(COUNTROWS(fact_oportunidades),0)
+ MEASURE fact_oportunidades[Ganadas] = CALCULATE([Oportunidades],KEEPFILTERS(fact_oportunidades[etapa]="Won"))
+ MEASURE fact_oportunidades[Perdidas] = CALCULATE([Oportunidades],KEEPFILTERS(fact_oportunidades[etapa]="Lost"))
+ MEASURE fact_oportunidades[Abiertas] = CALCULATE([Oportunidades],KEEPFILTERS(fact_oportunidades[etapa] IN {"Prospecting","Engaging"}))
+ MEASURE fact_oportunidades[Cerradas] = [Ganadas]+[Perdidas]
+ MEASURE fact_oportunidades[Valor Ganado] = COALESCE(CALCULATE(SUM(fact_oportunidades[valor_cierre]),KEEPFILTERS(fact_oportunidades[etapa]="Won")),0)
+ MEASURE fact_oportunidades[Tasa Ganancia Cerradas] = DIVIDE([Ganadas],[Cerradas])
+ MEASURE fact_oportunidades[Ganadas Sobre Total] = DIVIDE([Ganadas],[Oportunidades])
+ MEASURE fact_oportunidades[Valor Medio Ganado] = DIVIDE([Valor Ganado],[Ganadas])
+EVALUATE ROW("Oportunidades",[Oportunidades],"Ganadas",[Ganadas],"Perdidas",[Perdidas],"Abiertas",[Abiertas],"Cerradas",[Cerradas],"Valor Ganado",[Valor Ganado],"Tasa Ganancia Cerradas",[Tasa Ganancia Cerradas],"Ganadas Sobre Total",[Ganadas Sobre Total],"Valor Medio Ganado",[Valor Medio Ganado])

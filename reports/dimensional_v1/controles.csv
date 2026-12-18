@@ -1,0 +1,287 @@
+control,cumple
+dim_cuenta: recreación estable,True
+dim_producto: recreación estable,True
+dim_asesor: recreación estable,True
+dim_fecha_inicio: recreación estable,True
+dim_fecha_cierre: recreación estable,True
+fact_oportunidades: recreación estable,True
+dim_cuenta: clave completa y única,True
+dim_producto: clave completa y única,True
+dim_asesor: clave completa y única,True
+dim_fecha_inicio: clave completa y única,True
+dim_fecha_cierre: clave completa y única,True
+fact_oportunidades: clave completa y única,True
+Cuenta técnica: miembro único,True
+Cuenta técnica: indicador explícito,True
+Cuenta técnica: sin atributos empresariales inventados,True
+Cuentas de origen conservadas,True
+Hecho: conjunto de identificadores,True
+Hecho: mismas filas,True
+dim_cuenta: referencias completas,True
+dim_cuenta: conservación tras JOIN,True
+dim_producto: referencias completas,True
+dim_producto: conservación tras JOIN,True
+dim_asesor: referencias completas,True
+dim_asesor: conservación tras JOIN,True
+inicio: ausencias de fecha conservadas,True
+inicio: referencias informadas válidas,True
+inicio: clave corresponde a fecha original,True
+inicio: fecha original conservada,True
+cierre: ausencias de fecha conservadas,True
+cierre: referencias informadas válidas,True
+cierre: clave corresponde a fecha original,True
+cierre: fecha original conservada,True
+Cuenta: sustitución técnica limitada a NULL,True
+Hecho: product conservado,True
+Hecho: sales_agent conservado,True
+Hecho: deal_stage conservado,True
+Hecho: valor individual conservado,True
+Estado: banderas coherentes,True
+Cuenta desconocida: conteo conservado,True
+dim_fecha_inicio: fecha completa única y continua,True
+dim_fecha_inicio: claves AAAAMMDD,True
+dim_fecha_cierre: fecha completa única y continua,True
+dim_fecha_cierre: claves AAAAMMDD,True
+Calendarios de roles equivalentes,True
+inicio: filtro calendario conserva solo fechadas,True
+cierre: filtro calendario conserva solo fechadas,True
+Intersección de roles: conjunto correcto,True
+Global: total oportunidades,True
+Global: ganadas,True
+Global: perdidas,True
+Global: abiertas,True
+Global: valor ganado,True
+Global: tasa ganancia,True
+Global: valor medio,True
+productos GTX Pro: filas,True
+productos GTX Pro: valor Won,True
+productos GTX Pro: ganadas,True
+productos GTX Pro: perdidas,True
+productos GTX Plus Pro: filas,True
+productos GTX Plus Pro: valor Won,True
+productos GTX Plus Pro: ganadas,True
+productos GTX Plus Pro: perdidas,True
+productos MG Advanced: filas,True
+productos MG Advanced: valor Won,True
+productos MG Advanced: ganadas,True
+productos MG Advanced: perdidas,True
+productos GTX Plus Basic: filas,True
+productos GTX Plus Basic: valor Won,True
+productos GTX Plus Basic: ganadas,True
+productos GTX Plus Basic: perdidas,True
+productos GTX Basic: filas,True
+productos GTX Basic: valor Won,True
+productos GTX Basic: ganadas,True
+productos GTX Basic: perdidas,True
+productos GTK 500: filas,True
+productos GTK 500: valor Won,True
+productos GTK 500: ganadas,True
+productos GTK 500: perdidas,True
+productos MG Special: filas,True
+productos MG Special: valor Won,True
+productos MG Special: ganadas,True
+productos MG Special: perdidas,True
+asesores Darcel Schlecht: filas,True
+asesores Darcel Schlecht: valor Won,True
+asesores Darcel Schlecht: ganadas,True
+asesores Darcel Schlecht: perdidas,True
+asesores Vicki Laflamme: filas,True
+asesores Vicki Laflamme: valor Won,True
+asesores Vicki Laflamme: ganadas,True
+asesores Vicki Laflamme: perdidas,True
+asesores Kary Hendrixson: filas,True
+asesores Kary Hendrixson: valor Won,True
+asesores Kary Hendrixson: ganadas,True
+asesores Kary Hendrixson: perdidas,True
+asesores Cassey Cress: filas,True
+asesores Cassey Cress: valor Won,True
+asesores Cassey Cress: ganadas,True
+asesores Cassey Cress: perdidas,True
+asesores Donn Cantrell: filas,True
+asesores Donn Cantrell: valor Won,True
+asesores Donn Cantrell: ganadas,True
+asesores Donn Cantrell: perdidas,True
+asesores Reed Clapper: filas,True
+asesores Reed Clapper: valor Won,True
+asesores Reed Clapper: ganadas,True
+asesores Reed Clapper: perdidas,True
+asesores Zane Levy: filas,True
+asesores Zane Levy: valor Won,True
+asesores Zane Levy: ganadas,True
+asesores Zane Levy: perdidas,True
+asesores Corliss Cosme: filas,True
+asesores Corliss Cosme: valor Won,True
+asesores Corliss Cosme: ganadas,True
+asesores Corliss Cosme: perdidas,True
+asesores James Ascencio: filas,True
+asesores James Ascencio: valor Won,True
+asesores James Ascencio: ganadas,True
+asesores James Ascencio: perdidas,True
+asesores Daniell Hammack: filas,True
+asesores Daniell Hammack: valor Won,True
+asesores Daniell Hammack: ganadas,True
+asesores Daniell Hammack: perdidas,True
+asesores Maureen Marcano: filas,True
+asesores Maureen Marcano: valor Won,True
+asesores Maureen Marcano: ganadas,True
+asesores Maureen Marcano: perdidas,True
+asesores Gladys Colclough: filas,True
+asesores Gladys Colclough: valor Won,True
+asesores Gladys Colclough: ganadas,True
+asesores Gladys Colclough: perdidas,True
+asesores Markita Hansen: filas,True
+asesores Markita Hansen: valor Won,True
+asesores Markita Hansen: ganadas,True
+asesores Markita Hansen: perdidas,True
+asesores Kami Bicknell: filas,True
+asesores Kami Bicknell: valor Won,True
+asesores Kami Bicknell: ganadas,True
+asesores Kami Bicknell: perdidas,True
+asesores Marty Freudenburg: filas,True
+asesores Marty Freudenburg: valor Won,True
+asesores Marty Freudenburg: ganadas,True
+asesores Marty Freudenburg: perdidas,True
+asesores Elease Gluck: filas,True
+asesores Elease Gluck: valor Won,True
+asesores Elease Gluck: ganadas,True
+asesores Elease Gluck: perdidas,True
+asesores Jonathan Berthelot: filas,True
+asesores Jonathan Berthelot: valor Won,True
+asesores Jonathan Berthelot: ganadas,True
+asesores Jonathan Berthelot: perdidas,True
+asesores Anna Snelling: filas,True
+asesores Anna Snelling: valor Won,True
+asesores Anna Snelling: ganadas,True
+asesores Anna Snelling: perdidas,True
+asesores Hayden Neloms: filas,True
+asesores Hayden Neloms: valor Won,True
+asesores Hayden Neloms: ganadas,True
+asesores Hayden Neloms: perdidas,True
+asesores Boris Faz: filas,True
+asesores Boris Faz: valor Won,True
+asesores Boris Faz: ganadas,True
+asesores Boris Faz: perdidas,True
+asesores Rosalina Dieter: filas,True
+asesores Rosalina Dieter: valor Won,True
+asesores Rosalina Dieter: ganadas,True
+asesores Rosalina Dieter: perdidas,True
+asesores Rosie Papadopoulos: filas,True
+asesores Rosie Papadopoulos: valor Won,True
+asesores Rosie Papadopoulos: ganadas,True
+asesores Rosie Papadopoulos: perdidas,True
+asesores Cecily Lampkin: filas,True
+asesores Cecily Lampkin: valor Won,True
+asesores Cecily Lampkin: ganadas,True
+asesores Cecily Lampkin: perdidas,True
+asesores Moses Frase: filas,True
+asesores Moses Frase: valor Won,True
+asesores Moses Frase: ganadas,True
+asesores Moses Frase: perdidas,True
+asesores Garret Kinder: filas,True
+asesores Garret Kinder: valor Won,True
+asesores Garret Kinder: ganadas,True
+asesores Garret Kinder: perdidas,True
+asesores Lajuana Vencill: filas,True
+asesores Lajuana Vencill: valor Won,True
+asesores Lajuana Vencill: ganadas,True
+asesores Lajuana Vencill: perdidas,True
+asesores Versie Hillebrand: filas,True
+asesores Versie Hillebrand: valor Won,True
+asesores Versie Hillebrand: ganadas,True
+asesores Versie Hillebrand: perdidas,True
+asesores Niesha Huffines: filas,True
+asesores Niesha Huffines: valor Won,True
+asesores Niesha Huffines: ganadas,True
+asesores Niesha Huffines: perdidas,True
+asesores Wilburn Farren: filas,True
+asesores Wilburn Farren: valor Won,True
+asesores Wilburn Farren: ganadas,True
+asesores Wilburn Farren: perdidas,True
+asesores Violet Mclelland: filas,True
+asesores Violet Mclelland: valor Won,True
+asesores Violet Mclelland: ganadas,True
+asesores Violet Mclelland: perdidas,True
+asesores Carl Lin: filas,True
+asesores Carl Lin: valor Won,True
+asesores Carl Lin: ganadas,True
+asesores Carl Lin: perdidas,True
+asesores Carol Thompson: filas,True
+asesores Carol Thompson: valor Won,True
+asesores Carol Thompson: ganadas,True
+asesores Carol Thompson: perdidas,True
+asesores Elizabeth Anderson: filas,True
+asesores Elizabeth Anderson: valor Won,True
+asesores Elizabeth Anderson: ganadas,True
+asesores Elizabeth Anderson: perdidas,True
+asesores Mei-Mei Johns: filas,True
+asesores Mei-Mei Johns: valor Won,True
+asesores Mei-Mei Johns: ganadas,True
+asesores Mei-Mei Johns: perdidas,True
+asesores Natalya Ivanova: filas,True
+asesores Natalya Ivanova: valor Won,True
+asesores Natalya Ivanova: ganadas,True
+asesores Natalya Ivanova: perdidas,True
+oficinas West: filas,True
+oficinas West: valor Won,True
+oficinas West: ganadas,True
+oficinas West: perdidas,True
+oficinas Central: filas,True
+oficinas Central: valor Won,True
+oficinas Central: ganadas,True
+oficinas Central: perdidas,True
+oficinas East: filas,True
+oficinas East: valor Won,True
+oficinas East: ganadas,True
+oficinas East: perdidas,True
+sectores retail: filas,True
+sectores retail: valor Won,True
+sectores retail: ganadas,True
+sectores retail: perdidas,True
+sectores technology: filas,True
+sectores technology: valor Won,True
+sectores technology: ganadas,True
+sectores technology: perdidas,True
+sectores medical: filas,True
+sectores medical: valor Won,True
+sectores medical: ganadas,True
+sectores medical: perdidas,True
+sectores software: filas,True
+sectores software: valor Won,True
+sectores software: ganadas,True
+sectores software: perdidas,True
+sectores finance: filas,True
+sectores finance: valor Won,True
+sectores finance: ganadas,True
+sectores finance: perdidas,True
+sectores marketing: filas,True
+sectores marketing: valor Won,True
+sectores marketing: ganadas,True
+sectores marketing: perdidas,True
+sectores entertainment: filas,True
+sectores entertainment: valor Won,True
+sectores entertainment: ganadas,True
+sectores entertainment: perdidas,True
+sectores telecommunications: filas,True
+sectores telecommunications: valor Won,True
+sectores telecommunications: ganadas,True
+sectores telecommunications: perdidas,True
+sectores services: filas,True
+sectores services: valor Won,True
+sectores services: ganadas,True
+sectores services: perdidas,True
+sectores employment: filas,True
+sectores employment: valor Won,True
+sectores employment: ganadas,True
+sectores employment: perdidas,True
+sectores : filas,True
+sectores : valor Won,True
+sectores : ganadas,True
+sectores : perdidas,True
+Trimestre 2017-01-01: cerradas,True
+Trimestre 2017-01-01: valor,True
+Trimestre 2017-04-01: cerradas,True
+Trimestre 2017-04-01: valor,True
+Trimestre 2017-07-01: cerradas,True
+Trimestre 2017-07-01: valor,True
+Trimestre 2017-10-01: cerradas,True
+Trimestre 2017-10-01: valor,True

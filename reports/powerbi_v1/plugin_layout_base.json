@@ -1,0 +1,21 @@
+{
+  "schema": "codex.powerbi.reportLayoutPlan.v1",
+  "pageName": "Resumen comercial",
+  "pageWidth": 1600,
+  "pageHeight": 900,
+  "slotCount": 2,
+  "slots": [
+    {
+      "x": 32,
+      "y": 32.0,
+      "width": 758,
+      "height": 836
+    },
+    {
+      "x": 810,
+      "y": 32.0,
+      "width": 758,
+      "height": 836
+    }
+  ]
+}

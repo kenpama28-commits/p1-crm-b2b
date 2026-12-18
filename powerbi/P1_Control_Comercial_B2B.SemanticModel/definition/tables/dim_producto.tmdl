@@ -1,0 +1,51 @@
+table dim_producto
+	lineageTag: 159e16c7-8013-4284-a51d-2dff2255ceaa
+
+	column producto_key
+		dataType: string
+		isHidden
+		lineageTag: f0c45de6-d37b-4846-be58-1cc025b48511
+		summarizeBy: none
+		sourceColumn: producto_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto
+		dataType: string
+		lineageTag: 7fd403b4-3775-4751-baa3-b0461b6165b8
+		summarizeBy: none
+		sourceColumn: producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column serie
+		dataType: string
+		lineageTag: 9ebaba4f-af66-45bb-8622-cd31910828f9
+		summarizeBy: none
+		sourceColumn: serie
+
+		annotation SummarizationSetBy = Automatic
+
+	column precio_referencia
+		dataType: double
+		lineageTag: 6a3d170e-b136-4ed1-824d-b62c79156c5e
+		summarizeBy: none
+		sourceColumn: precio_referencia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition dim_producto = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("127.0.0.1:55433", "p1_crm_b2b"),
+				    bi_p1_dim_producto = Origen{[Schema="bi_p1",Item="dim_producto"]}[Data]
+				in
+				    bi_p1_dim_producto
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

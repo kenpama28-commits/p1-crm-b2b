@@ -1,0 +1,240 @@
+{
+  "evidence_type": "local_artifacts",
+  "pbix": {
+    "path": "reports\\P1_Control_Comercial_B2B.pbix",
+    "bytes": 366694,
+    "sha256": "cf62231fe718de2f9e5a3dab937e278cc4c04b658b86d1987578fa0a9c162530"
+  },
+  "editable_files": [
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.pbip",
+      "sha256": "fd4afa35247c5df9b1e58d04bea8134b4b6249f4064e0b46a7af49f757dcd8e1"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\page.json",
+      "sha256": "6294650b0a6108bbcd7abf3e5af8db5019ee86200877e7e9cb40474350a93007"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_footer\\visual.json",
+      "sha256": "5b36e0312358efb95cebcea7a2937b02c73e084ee0d8d0d377a894daf797f433"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_header\\visual.json",
+      "sha256": "9e34a3a115d574abfe957d2ab6921076bcc28da7fbeef9b7461134b37f41c4be"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_interpretation\\visual.json",
+      "sha256": "164d0c6d27bae893713beb6379623d56fbe5e37809b608c4eb60365289bb7f51"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_0\\visual.json",
+      "sha256": "151a754b52ca09b290ec7bb8ed3e74cc5966d3ef6fee0d531966f2cb8b332754"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_1\\visual.json",
+      "sha256": "20dbe75a8becb9e5784e02929ae41e8dcb547c181e86c2d8321369205a60b3a1"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_2\\visual.json",
+      "sha256": "2dd1cdd49e2d26f2f8bb37c45f7f086236fcecd79f720d0500fb0a8b23a5f91f"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_3\\visual.json",
+      "sha256": "56a55a194b7999add4c7d214c2e21fdebfe0df8cdc08d434cda21b43ff62159b"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_month\\visual.json",
+      "sha256": "969c069d34d04b103bf231d580a19ee3a7228c1701a167628f8ddbc92ddf4182"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_office\\visual.json",
+      "sha256": "19d409241464cf3544e6432d60dd4410508c4470532a3456eb8d25851f404c02"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_product\\visual.json",
+      "sha256": "c6e7fedda47658e0988a00799b5b2323b68db4ec13affc81dc82dbc49f06c2f3"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_scope\\visual.json",
+      "sha256": "d557abc0066732cc731f07be7c0887b2b87cf3af7ffdc4113a328df7cb198dab"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_subtitle\\visual.json",
+      "sha256": "b21a4232c47fcad335e90085d38ce8a91ee8a0d2fdfc8d91a48af677262d53b2"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\monthly_value\\visual.json",
+      "sha256": "62d7e8ca1aa996246cc238587a3d221a700cf2bdc92c7bede9b542ca414a91f8"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\quarter_results\\visual.json",
+      "sha256": "85fe64895a6b812c55b5d73ed6bb7d7f9fae7c62f799cccd37e0c3179ae66590"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\page.json",
+      "sha256": "da84ca0cdb429238a2805929b5bdbad0d593fe300a8bed78dbaf5c2d48495111"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\ad9c96bf5571da0de22e\\visual.json",
+      "sha256": "fe5303cae308aa1c8750f93fec261251a5a99b2002fcc93ea9c78d74566e9227"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\be0a07fbd08ae2206e39\\visual.json",
+      "sha256": "91c689b61400a15b95038da47518fb050fe3f5264241796a3e2bd843fd981fa8"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\filter_office\\visual.json",
+      "sha256": "b4c63840779d6c58cbc877cc4be9bdd2959cd36ac6058a77868d528cfcbd5afe"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\filter_product\\visual.json",
+      "sha256": "e077c169daa385a4f0ff0a2b7451ee70b818cfb89a34f738b6466e93dfe445a0"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\filter_sector\\visual.json",
+      "sha256": "f360511b5d3d4fd378986eb5515f54eea09b4bf29f1c04d0ef80ea3b2b74c9b7"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_result_0\\visual.json",
+      "sha256": "1f1a6dd239472cf31edb0fbfb6a1d5207b01e3826e489ab21109f4da70ddf84f"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_result_1\\visual.json",
+      "sha256": "fcb706ab99d5e573fb11a8817d2aae42f87fc3b4b537623e6c54a67f8a1465c2"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_result_2\\visual.json",
+      "sha256": "a575aefa4f767431c58636cad0a07283627ed038c1d05a1c9a5498656718e4c3"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_summary_1\\visual.json",
+      "sha256": "913fb5d5d85c3936bd3c6a00fd111d6672015092d4e07d40a48d749d34ded4a2"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_summary_2\\visual.json",
+      "sha256": "3498a3d73f3a113fd40920fd2348d506a6eff3b1806f764cb91bedb35148b865"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_summary_3\\visual.json",
+      "sha256": "0761e1d6f02d4e6d7b725291ba5b718e4d5515dfd200c627a227c500e61b2460"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\office_value\\visual.json",
+      "sha256": "55bffb1cc6fac539b2c224fd38fff2c9369c893793d52f1e0d94bd76eef4acbb"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\product_value\\visual.json",
+      "sha256": "aa374de399038085caedf5bb9d855d9c5d00bfd571e58de0f1fd3752d51c38de"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\summary_footer\\visual.json",
+      "sha256": "6fc06d5d0ce6996301cd1f36fb5cb07dc3e50f1bba1c7d803b5571f0a4306dcb"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\summary_interpretation\\visual.json",
+      "sha256": "bae22efa8ff87a7009199c70b1c0c889a8e7f89d7c355be62961200ad413d7ac"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\summary_subtitle\\visual.json",
+      "sha256": "4cd311cd484bca2faf11409f01b668039b8986a3c59695f2deb0bafa4e0468f2"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\pages.json",
+      "sha256": "31ec8cac2ff7e1fe5618ed18907567a36405f954d6fb1efbc812a0f79bd1c0c7"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\report.json",
+      "sha256": "00d10052dd131dba489d651e148dcaff4e4c80977d263946c07c5a1a059b04c3"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\version.json",
+      "sha256": "c8bdd966a85f1eaab4312d2096b6d7b508243e4d7bc5a4d25af3cfcb1056a4e7"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\definition.pbir",
+      "sha256": "87f479dd227b0e6217c9d507c42ce74a37ddf663479c2f71b1051715411e7d96"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\StaticResources\\RegisteredResources\\CRM_B2B_Profesional.json",
+      "sha256": "6494fba1967b3830c3b8783884aa36d762ed57c5a2cb75c2a4045e97e3560baa"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.Report\\StaticResources\\SharedResources\\BaseThemes\\CY25SU11.json",
+      "sha256": "acfb6d5bc9b1151dafecd2d7e0b523308f42ce6f37c0bef01ff3ec3bba6d7148"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\cultures\\es-ES.tmdl",
+      "sha256": "51d3df5097c675c1cab61ef3ad4159b9c8399f4130876de368a24e893112c4bf"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\database.tmdl",
+      "sha256": "9a6ad8aa9995edfcd08e6a82a81d8cd00de0aa9743c1331b3b8efd8c962abd12"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\model.tmdl",
+      "sha256": "5d164bbb15c01c404764df12f7f3151c8ffaa9d6c7e1e8442de9d5f8545d386e"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\relationships.tmdl",
+      "sha256": "e613d45370d077077d140d5a826c9baced8f7a9ce632dc0b296a27a065fac9d9"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\DateTableTemplate_9a5d97de-73d3-4a3e-98c4-7f5b0a001604.tmdl",
+      "sha256": "c6ee24e0a7fa659d27e2f2f7a00875371013688ea428f4bb4cb7ba118f4c1b55"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\dim_asesor.tmdl",
+      "sha256": "50aefa9ed05812448972d41513e5fc9ac83e598d68db8ffa085c654406415e7f"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\dim_cuenta.tmdl",
+      "sha256": "ff8628dad7f871caeae955f9d9b3b363a7c521259dd0ffd9e134001de4042a90"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\dim_fecha_cierre.tmdl",
+      "sha256": "4c27091312741118881c9ff59123ceb92d81a56d7e2036caff35c72ec71929bb"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\dim_fecha_inicio.tmdl",
+      "sha256": "e647f73c7ee6aae556d5dfa172dc5bfa0f7fd7fa556d0560bee8545d6233af50"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\dim_producto.tmdl",
+      "sha256": "3d526a442b76edc00ee36fdf0052512dfd4ac57083c2bf29b909b844d38aa308"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\fact_oportunidades.tmdl",
+      "sha256": "a23dff3574ddcb5899240a5e0151ff101befb892e80fd1674f0b43262ebd6d3e"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\LocalDateTable_017740f6-8fbe-4010-ac5e-82ebac02c80d.tmdl",
+      "sha256": "163d5d0fa7e6e1dce9f940c0346d1295e488aeb65179b9e1efd156fcf21906e1"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\LocalDateTable_0d48abd6-bb58-4202-8af7-a692f7b6ae5a.tmdl",
+      "sha256": "0847ae7e7710d55da3a12ab8de3421e57b824ed75745fe558e2533c80a2f9af6"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\LocalDateTable_479af626-6e0a-45bd-a886-e5369e86b05f.tmdl",
+      "sha256": "8baaf5b08c6123037320d6e6a14244ab50694eb1ea677af3f76534e6ef03e4c9"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition\\tables\\LocalDateTable_b82dbb78-232d-4709-8732-8946e68d05cc.tmdl",
+      "sha256": "2899516c0b0f1ff7100984247884078fc564a23bfd2c281b52eac2087a75c325"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\definition.pbism",
+      "sha256": "73a1ae4c89d7488f553788adc772a04c805d1c9e0d7333e2b2b5476aad8e5a5f"
+    },
+    {
+      "path": "powerbi\\P1_Control_Comercial_B2B.SemanticModel\\diagramLayout.json",
+      "sha256": "e6c9674593cb56c85a933e42f6668575dc9c2fe824034d892b7a051a70af5734"
+    },
+    {
+      "path": "powerbi\\tema_crm_b2b.json",
+      "sha256": "a9ac622049ddcec3e8f5e134ebf49949c90e422a644e76b469ae0525917b0bb5"
+    }
+  ],
+  "original_preserved_in_local_backup": true,
+  "desktop_render_cases": 5
+}

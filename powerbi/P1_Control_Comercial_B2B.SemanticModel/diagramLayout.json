@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 550.59193526062541,
+            "y": 0
+          },
+          "nodeIndex": "dim_asesor",
+          "nodeLineageTag": "faf182d9-2b4b-47f4-bb3b-14760967253a",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 34.316682325360006,
+            "y": 12.857142857142858
+          },
+          "nodeIndex": "dim_cuenta",
+          "nodeLineageTag": "dfd0c748-12d8-4664-a281-d223740ca99b",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1152.0891747325186,
+            "y": 0
+          },
+          "nodeIndex": "dim_fecha_cierre",
+          "nodeLineageTag": "949a30ff-3d61-4e1d-9640-ed65c67f574a",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 840.44864814838377,
+            "y": 0
+          },
+          "nodeIndex": "dim_fecha_inicio",
+          "nodeLineageTag": "d038a17f-a01d-4ad9-8c05-378f83ce6d64",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 284.04310347147,
+            "y": 0
+          },
+          "nodeIndex": "dim_producto",
+          "nodeLineageTag": "159e16c7-8013-4284-a51d-2dff2255ceaa",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 519.99405331269759,
+            "y": 507.5
+          },
+          "nodeIndex": "fact_oportunidades",
+          "nodeLineageTag": "47277cc8-f0ef-452c-8e54-5eb678bdd9a8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 5
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 70,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

@@ -1,0 +1,325 @@
+{
+  "cambios_adicionales_segunda_aplicacion": 0,
+  "controles": [
+    {
+      "control": "accounts: esquema y filas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts: valores no intervenidos",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts.sector: solo mapeos autorizados",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts: clave completa y unica",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts: campos documentados",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "products: esquema y filas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "products: valores no intervenidos",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "products: clave completa y unica",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "products: campos documentados",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_teams: esquema y filas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_teams: valores no intervenidos",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_teams: clave completa y unica",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_teams: campos documentados",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline: esquema y filas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline: valores no intervenidos",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline.product: solo mapeos autorizados",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline: clave completa y unica",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline: campos documentados",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "data_dictionary: esquema y filas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "data_dictionary: valores no intervenidos",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Total Won conservado",
+      "cumple": true,
+      "detalle": "10005534"
+    },
+    {
+      "control": "Valores de cierre individuales conservados",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Bitacora sin eventos repetidos",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "R01: conteo trazable",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "R02: conteo trazable",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline.product: referencias informadas validas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline.account: referencias informadas validas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline.sales_agent: referencias informadas validas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts.subsidiary_of: referencias informadas validas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts.year_established: tipo y dominio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts.employees: tipo y dominio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts.revenue: tipo y dominio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "products.sales_price: tipo y dominio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline.close_value: tipo y dominio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "engage_date: fechas informadas validas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "close_date: fechas informadas validas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Secuencia temporal valida",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Etapas reconocidas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Cerradas: account obligatorio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Cerradas: engage_date obligatorio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Cerradas: close_date obligatorio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Cerradas: close_value obligatorio",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Engaging: fecha de inicio requerida",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts: ausencias conservadas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "products: ausencias conservadas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_teams: ausencias conservadas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline: ausencias conservadas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "data_dictionary: ausencias conservadas",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "accounts: idempotencia",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "products: idempotencia",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_teams: idempotencia",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "sales_pipeline: idempotencia",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "data_dictionary: idempotencia",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Segunda aplicacion sin cambios",
+      "cumple": true,
+      "detalle": ""
+    },
+    {
+      "control": "Originales intactos",
+      "cumple": true,
+      "detalle": ""
+    }
+  ],
+  "diferencia": "0",
+  "identificador_entrega": "de75201d1a9c98e71e0a40e37c745ea1afa5b4c827e08d241b3da6d993df34b7",
+  "impacto": [
+    {
+      "cambios": 1480,
+      "campo": "product",
+      "regla": "R01",
+      "tabla": "sales_pipeline"
+    },
+    {
+      "cambios": 12,
+      "campo": "sector",
+      "regla": "R02",
+      "tabla": "accounts"
+    }
+  ],
+  "referencias": [
+    {
+      "campo": "product",
+      "origen": "sales_pipeline",
+      "sin_correspondencia": 0,
+      "vacios": 0
+    },
+    {
+      "campo": "account",
+      "origen": "sales_pipeline",
+      "sin_correspondencia": 0,
+      "vacios": 1425
+    },
+    {
+      "campo": "sales_agent",
+      "origen": "sales_pipeline",
+      "sin_correspondencia": 0,
+      "vacios": 0
+    },
+    {
+      "campo": "subsidiary_of",
+      "origen": "accounts",
+      "sin_correspondencia": 0,
+      "vacios": 70
+    }
+  ],
+  "valor_ganado_depurado": "10005534",
+  "valor_ganado_original": "10005534",
+  "version": "crm_b2b_v1"
+}

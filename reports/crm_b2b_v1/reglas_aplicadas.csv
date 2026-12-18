@@ -1,0 +1,3 @@
+regla,version,tabla,campo,clave,anterior,canonico
+R01,1.0.0,sales_pipeline,product,opportunity_id,GTXPro,GTX Pro
+R02,1.0.0,accounts,sector,account,technolgy,technology

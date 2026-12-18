@@ -1,0 +1,97 @@
+table dim_cuenta
+	lineageTag: dfd0c748-12d8-4664-a281-d223740ca99b
+
+	column cuenta_key
+		dataType: string
+		isHidden
+		lineageTag: 71c34162-56d9-456a-9643-cfc95907f714
+		summarizeBy: none
+		sourceColumn: cuenta_key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column cuenta
+		dataType: string
+		lineageTag: 9ae825be-588b-4438-8bd5-1a4cedb27bd6
+		summarizeBy: none
+		sourceColumn: cuenta
+
+		annotation SummarizationSetBy = Automatic
+
+	column sector
+		dataType: string
+		lineageTag: 781c0ef5-2ad6-4f5a-ab47-fb4eaaea1180
+		summarizeBy: none
+		sourceColumn: sector
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_fundacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 6dbddc7e-66e8-4a78-9cc3-5bc2ab3abe65
+		summarizeBy: none
+		sourceColumn: anio_fundacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column ingreso_anual_cuenta_millones_usd
+		dataType: double
+		lineageTag: 5998071e-da6a-45f0-b1f7-91ce5fb54760
+		summarizeBy: none
+		sourceColumn: ingreso_anual_cuenta_millones_usd
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column empleados
+		dataType: int64
+		formatString: 0
+		lineageTag: d850541a-d3bf-4179-97d8-fa1f798d2b91
+		summarizeBy: none
+		sourceColumn: empleados
+
+		annotation SummarizationSetBy = Automatic
+
+	column sede_cuenta
+		dataType: string
+		lineageTag: b805d324-2547-48b3-8954-8e09ff19feff
+		summarizeBy: none
+		sourceColumn: sede_cuenta
+
+		annotation SummarizationSetBy = Automatic
+
+	column matriz
+		dataType: string
+		lineageTag: be06f25b-8e2b-4bdb-b24c-043fc0f6cf77
+		summarizeBy: none
+		sourceColumn: matriz
+
+		annotation SummarizationSetBy = Automatic
+
+	column cuenta_identificada
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 6750aa8b-b980-40f1-bf19-8cfb4e622ee1
+		summarizeBy: none
+		sourceColumn: cuenta_identificada
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_cuenta = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("127.0.0.1:55433", "p1_crm_b2b"),
+				    bi_p1_dim_cuenta = Origen{[Schema="bi_p1",Item="dim_cuenta"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(bi_p1_dim_cuenta,{{"anio_fundacion", Int64.Type}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

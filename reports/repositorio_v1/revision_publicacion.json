@@ -1,0 +1,234 @@
+{
+  "evidence_type": "local_repository_review",
+  "public_candidates": 150,
+  "max_file_bytes": 970757,
+  "checks_passed": 31,
+  "checks_total": 31,
+  "checks": [
+    {
+      "check": "Private directories excluded",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Known private paths ignored",
+      "passed": true,
+      "detail": [
+        ".local/postgres_config.json",
+        ".venv/pyvenv.cfg",
+        "powerbi/P1_Control_Comercial_B2B.SemanticModel/.pbi/cache.abf"
+      ]
+    },
+    {
+      "check": "No known local secrets in public candidates",
+      "passed": true,
+      "detail": {
+        "matched_files": [],
+        "scope": "Exact known local PostgreSQL credentials; plain files and uncompressed PBIX members."
+      }
+    },
+    {
+      "check": "No personal absolute paths in public text",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Local documentation links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Public JSON parses",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Notebook Python syntax",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Nine executed notebooks without saved errors",
+      "passed": true,
+      "detail": [
+        {
+          "file": "notebooks/01_explorar_fuente.ipynb",
+          "code_cells": 6,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/02_validar_estructura_claves_vacios.ipynb",
+          "code_cells": 7,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/03_validar_tipos_fechas_referencias.ipynb",
+          "code_cells": 9,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/04_reglas_y_ensayo_depuracion.ipynb",
+          "code_cells": 7,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/05_generar_capa_depurada.ipynb",
+          "code_cells": 8,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/06_modelo_relacional_y_carga_postgresql.ipynb",
+          "code_cells": 6,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/07_analisis_sql_indicadores_comerciales.ipynb",
+          "code_cells": 8,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/08_modelo_dimensional_power_bi.ipynb",
+          "code_cells": 6,
+          "has_saved_outputs": true,
+          "errors": []
+        },
+        {
+          "file": "notebooks/09_validacion_informe_power_bi.ipynb",
+          "code_cells": 5,
+          "has_saved_outputs": true,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "check": "Raw SHA256 data/raw/accounts.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Raw SHA256 data/raw/data_dictionary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Raw SHA256 data/raw/products.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Raw SHA256 data/raw/sales_pipeline.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Raw SHA256 data/raw/sales_teams.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 crm_b2b_v1/accounts.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 crm_b2b_v1/data_dictionary.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 crm_b2b_v1/products.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 crm_b2b_v1/sales_pipeline.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 crm_b2b_v1/sales_teams.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 modelo_dimensional_v1/dim_cuenta.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 modelo_dimensional_v1/dim_producto.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 modelo_dimensional_v1/dim_asesor.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 modelo_dimensional_v1/dim_fecha_inicio.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 modelo_dimensional_v1/dim_fecha_cierre.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Processed SHA256 modelo_dimensional_v1/fact_oportunidades.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SQL indicator hash unchanged",
+      "passed": true,
+      "detail": "Same text normalization used by notebook 07; independent of CRLF/LF."
+    },
+    {
+      "check": "PBIX delivery hash unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Six notebooks run in clean public-files copy",
+      "passed": true,
+      "detail": {
+        "notebooks": 6,
+        "code_cells": 42
+      }
+    },
+    {
+      "check": "Native PDF has two pages",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PDF overview baseline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PDF closure baseline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PDF has no author credentials",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "limitations": [
+    "Exact known-secret scan is not an exhaustive security audit.",
+    "No remote publication, Git commit or software license selection performed.",
+    "PostgreSQL and Desktop were not reinstalled on a different machine."
+  ]
+}

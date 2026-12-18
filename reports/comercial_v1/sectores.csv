@@ -1,0 +1,12 @@
+sector,cuenta_no_identificada,oportunidades,ganadas,perdidas,abiertas,valor_ganado,tasa_ganancia_cerradas_pct
+retail,False,1397,799,468,130,1867528.00,63.06
+technology,False,1165,671,387,107,1515487.00,63.42
+medical,False,1051,592,358,101,1359595.00,62.32
+software,False,757,450,254,53,1077934.00,63.92
+finance,False,678,375,238,65,950908.00,61.17
+marketing,False,674,404,219,51,922321.00,64.85
+entertainment,False,451,260,142,49,689007.00,64.68
+telecommunications,False,501,285,171,45,653574.00,62.50
+services,False,390,223,129,38,533006.00,63.35
+employment,False,311,179,107,25,436174.00,62.59
+,True,1425,0,0,1425,0,

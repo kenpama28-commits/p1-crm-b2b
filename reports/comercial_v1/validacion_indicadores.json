@@ -1,0 +1,1912 @@
+{
+  "dataset_version": "crm_b2b_v1",
+  "delivery_id": "de75201d1a9c98e71e0a40e37c745ea1afa5b4c827e08d241b3da6d993df34b7",
+  "snapshot_sha256": "584f3f6708ce096951c2c285b4ab61f1857e984797d2b6ba7df9b93c9c1e1113",
+  "sql_sha256": "2a5b38ffbfb3b042ea2755fa05fc8a75fb055b36c35db240f10e4bc4936caf5b",
+  "sesion": {
+    "rol": "p1_lectura",
+    "solo_lectura": true,
+    "aislamiento": "repeatable read"
+  },
+  "consultas": [
+    "resumen",
+    "etapas",
+    "productos",
+    "asesores",
+    "oficinas",
+    "cierres_trimestrales",
+    "sectores",
+    "ciclo_cierre"
+  ],
+  "controles": [
+    {
+      "control": "Global: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Global: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Global: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Global: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Global: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Global: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Global: proporción Won",
+      "cumple": true
+    },
+    {
+      "control": "Global: media Won",
+      "cumple": true
+    },
+    {
+      "control": "Global: cuentas ausentes",
+      "cumple": true
+    },
+    {
+      "control": "Global: porcentaje cuenta ausente en abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Etapa Engaging",
+      "cumple": true
+    },
+    {
+      "control": "Participación etapa Engaging",
+      "cumple": true
+    },
+    {
+      "control": "Engaging: sin_cuenta",
+      "cumple": true
+    },
+    {
+      "control": "Engaging: sin_fecha_cierre",
+      "cumple": true
+    },
+    {
+      "control": "Engaging: sin_valor_cierre",
+      "cumple": true
+    },
+    {
+      "control": "Etapa Lost",
+      "cumple": true
+    },
+    {
+      "control": "Participación etapa Lost",
+      "cumple": true
+    },
+    {
+      "control": "Lost: sin_cuenta",
+      "cumple": true
+    },
+    {
+      "control": "Lost: sin_fecha_cierre",
+      "cumple": true
+    },
+    {
+      "control": "Lost: sin_valor_cierre",
+      "cumple": true
+    },
+    {
+      "control": "Etapa Prospecting",
+      "cumple": true
+    },
+    {
+      "control": "Participación etapa Prospecting",
+      "cumple": true
+    },
+    {
+      "control": "Prospecting: sin_cuenta",
+      "cumple": true
+    },
+    {
+      "control": "Prospecting: sin_fecha_cierre",
+      "cumple": true
+    },
+    {
+      "control": "Prospecting: sin_valor_cierre",
+      "cumple": true
+    },
+    {
+      "control": "Etapa Won",
+      "cumple": true
+    },
+    {
+      "control": "Participación etapa Won",
+      "cumple": true
+    },
+    {
+      "control": "Won: sin_cuenta",
+      "cumple": true
+    },
+    {
+      "control": "Won: sin_fecha_cierre",
+      "cumple": true
+    },
+    {
+      "control": "Won: sin_valor_cierre",
+      "cumple": true
+    },
+    {
+      "control": "productos: cobertura maestro",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Pro: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "GTX Pro: media Won",
+      "cumple": true
+    },
+    {
+      "control": "GTX Pro: participación de valor",
+      "cumple": true
+    },
+    {
+      "control": "GTX Pro: ranking",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Pro: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "GTX Plus Pro: media Won",
+      "cumple": true
+    },
+    {
+      "control": "GTX Plus Pro: participación de valor",
+      "cumple": true
+    },
+    {
+      "control": "GTX Plus Pro: ranking",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Advanced: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "MG Advanced: media Won",
+      "cumple": true
+    },
+    {
+      "control": "MG Advanced: participación de valor",
+      "cumple": true
+    },
+    {
+      "control": "MG Advanced: ranking",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Plus Basic: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "GTX Plus Basic: media Won",
+      "cumple": true
+    },
+    {
+      "control": "GTX Plus Basic: participación de valor",
+      "cumple": true
+    },
+    {
+      "control": "GTX Plus Basic: ranking",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "productos GTX Basic: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "GTX Basic: media Won",
+      "cumple": true
+    },
+    {
+      "control": "GTX Basic: participación de valor",
+      "cumple": true
+    },
+    {
+      "control": "GTX Basic: ranking",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "productos GTK 500: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "GTK 500: media Won",
+      "cumple": true
+    },
+    {
+      "control": "GTK 500: participación de valor",
+      "cumple": true
+    },
+    {
+      "control": "GTK 500: ranking",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "productos MG Special: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "MG Special: media Won",
+      "cumple": true
+    },
+    {
+      "control": "MG Special: participación de valor",
+      "cumple": true
+    },
+    {
+      "control": "MG Special: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores: cobertura maestro",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Darcel Schlecht: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Darcel Schlecht: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Vicki Laflamme: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Vicki Laflamme: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kary Hendrixson: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Kary Hendrixson: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cassey Cress: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Cassey Cress: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Donn Cantrell: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Donn Cantrell: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Reed Clapper: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Reed Clapper: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Zane Levy: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Zane Levy: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Corliss Cosme: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Corliss Cosme: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores James Ascencio: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "James Ascencio: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Daniell Hammack: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Daniell Hammack: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Maureen Marcano: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Maureen Marcano: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Gladys Colclough: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Gladys Colclough: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Markita Hansen: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Markita Hansen: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Kami Bicknell: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Kami Bicknell: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Marty Freudenburg: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Marty Freudenburg: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elease Gluck: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Elease Gluck: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Jonathan Berthelot: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Jonathan Berthelot: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Anna Snelling: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Anna Snelling: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Hayden Neloms: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Hayden Neloms: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Boris Faz: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Boris Faz: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosalina Dieter: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Rosalina Dieter: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Rosie Papadopoulos: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Rosie Papadopoulos: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Cecily Lampkin: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Cecily Lampkin: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Moses Frase: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Moses Frase: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Garret Kinder: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Garret Kinder: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Lajuana Vencill: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Lajuana Vencill: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Versie Hillebrand: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Versie Hillebrand: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Niesha Huffines: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Niesha Huffines: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Wilburn Farren: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Wilburn Farren: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Violet Mclelland: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Violet Mclelland: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carl Lin: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Carl Lin: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Carol Thompson: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Carol Thompson: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Elizabeth Anderson: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Elizabeth Anderson: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Mei-Mei Johns: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Mei-Mei Johns: ranking",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "asesores Natalya Ivanova: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Natalya Ivanova: ranking",
+      "cumple": true
+    },
+    {
+      "control": "Oficina West: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Oficina West: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina West: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina West: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina West: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Oficina West: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Oficina Central: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Oficina Central: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina Central: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina Central: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina Central: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Oficina Central: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Oficina East: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Oficina East: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina East: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina East: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Oficina East: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Oficina East: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector retail: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector retail: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector retail: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector retail: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector retail: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector retail: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector technology: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector technology: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector technology: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector technology: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector technology: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector technology: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector medical: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector medical: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector medical: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector medical: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector medical: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector medical: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector software: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector software: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector software: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector software: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector software: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector software: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector finance: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector finance: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector finance: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector finance: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector finance: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector finance: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector marketing: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector marketing: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector marketing: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector marketing: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector marketing: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector marketing: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector entertainment: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector entertainment: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector entertainment: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector entertainment: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector entertainment: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector entertainment: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector telecommunications: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector telecommunications: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector telecommunications: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector telecommunications: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector telecommunications: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector telecommunications: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector services: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector services: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector services: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector services: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector services: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector services: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector employment: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector employment: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector employment: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector employment: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector employment: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector employment: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "Sector nan: oportunidades",
+      "cumple": true
+    },
+    {
+      "control": "Sector nan: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "Sector nan: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "Sector nan: abiertas",
+      "cumple": true
+    },
+    {
+      "control": "Sector nan: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "Sector nan: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "2017-01-01: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "2017-01-01: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "2017-01-01: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "2017-01-01: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "2017-01-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "2017-01-01: cobertura fechas",
+      "cumple": true
+    },
+    {
+      "control": "2017-01-01: variación",
+      "cumple": true
+    },
+    {
+      "control": "2017-04-01: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "2017-04-01: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "2017-04-01: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "2017-04-01: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "2017-04-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "2017-04-01: cobertura fechas",
+      "cumple": true
+    },
+    {
+      "control": "2017-04-01: variación",
+      "cumple": true
+    },
+    {
+      "control": "2017-07-01: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "2017-07-01: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "2017-07-01: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "2017-07-01: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "2017-07-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "2017-07-01: cobertura fechas",
+      "cumple": true
+    },
+    {
+      "control": "2017-07-01: variación",
+      "cumple": true
+    },
+    {
+      "control": "2017-10-01: ganadas",
+      "cumple": true
+    },
+    {
+      "control": "2017-10-01: perdidas",
+      "cumple": true
+    },
+    {
+      "control": "2017-10-01: valor_ganado",
+      "cumple": true
+    },
+    {
+      "control": "2017-10-01: tasa_ganancia_cerradas_pct",
+      "cumple": true
+    },
+    {
+      "control": "2017-10-01: cerradas",
+      "cumple": true
+    },
+    {
+      "control": "2017-10-01: cobertura fechas",
+      "cumple": true
+    },
+    {
+      "control": "2017-10-01: variación",
+      "cumple": true
+    },
+    {
+      "control": "Duración Lost",
+      "cumple": true
+    },
+    {
+      "control": "Duración Won",
+      "cumple": true
+    },
+    {
+      "control": "productos: conservación total filas",
+      "cumple": true
+    },
+    {
+      "control": "productos: conservación valor",
+      "cumple": true
+    },
+    {
+      "control": "asesores: conservación total filas",
+      "cumple": true
+    },
+    {
+      "control": "asesores: conservación valor",
+      "cumple": true
+    },
+    {
+      "control": "oficinas: conservación total filas",
+      "cumple": true
+    },
+    {
+      "control": "oficinas: conservación valor",
+      "cumple": true
+    },
+    {
+      "control": "sectores: conservación total filas",
+      "cumple": true
+    },
+    {
+      "control": "sectores: conservación valor",
+      "cumple": true
+    },
+    {
+      "control": "Trimestres: conservación cerradas",
+      "cumple": true
+    },
+    {
+      "control": "Trimestres: conservación valor",
+      "cumple": true
+    },
+    {
+      "control": "Ciclo: cobertura cerradas",
+      "cumple": true
+    },
+    {
+      "control": "Tasa sin denominador: no aplicable",
+      "cumple": true
+    }
+  ],
+  "fallidos": 0,
+  "indicadores_globales": {
+    "oportunidades": 8800,
+    "ganadas": 4238,
+    "perdidas": 2473,
+    "abiertas": 2089,
+    "valor_ganado": "10005534.00",
+    "tasa_ganancia_cerradas_pct": "63.15",
+    "ganadas_sobre_total_pct": "48.16",
+    "valor_medio_ganado": "2360.91",
+    "sin_cuenta": 1425,
+    "abiertas_sin_cuenta": 1425,
+    "sin_cuenta_sobre_abiertas_pct": "68.21",
+    "primer_inicio": "2016-10-20",
+    "ultimo_inicio": "2017-12-27",
+    "primer_cierre": "2017-03-01",
+    "ultimo_cierre": "2017-12-31"
+  },
+  "limites": [
+    "Fuente ficticia e histórica",
+    "Moneda de cierre sin confirmación",
+    "No contiene facturación, cobros ni metas",
+    "Primer trimestre sin cierres observados en enero/febrero; variación con cobertura desigual",
+    "Tasa de cerradas y duración no predicen resultados de abiertas"
+  ]
+}

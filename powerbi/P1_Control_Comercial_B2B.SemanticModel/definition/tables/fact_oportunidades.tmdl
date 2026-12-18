@@ -1,0 +1,184 @@
+table fact_oportunidades
+	lineageTag: 47277cc8-f0ef-452c-8e54-5eb678bdd9a8
+
+	measure Oportunidades = COALESCE(COUNTROWS(fact_oportunidades),0)
+		formatString: #,0
+		lineageTag: fcd13e3f-7577-4031-b73d-27b9c551d6a4
+
+	measure Ganadas = CALCULATE([Oportunidades],KEEPFILTERS(fact_oportunidades[etapa]="Won"))
+		formatString: #,0
+		lineageTag: e295b3bf-d9da-48bd-935e-8e6f77fcae96
+
+	measure Perdidas = CALCULATE([Oportunidades],KEEPFILTERS(fact_oportunidades[etapa]="Lost"))
+		formatString: #,0
+		lineageTag: d8af10c9-165e-4bbd-808c-abdff6d643f6
+
+	measure Abiertas = CALCULATE([Oportunidades],KEEPFILTERS(fact_oportunidades[etapa] IN {"Prospecting","Engaging"}))
+		formatString: #,0
+		lineageTag: 1826bea5-852d-4dc3-9d19-aa085a6e3a61
+
+	measure Cerradas = [Ganadas]+[Perdidas]
+		formatString: #,0
+		lineageTag: ce44f4d2-cae0-414b-9bd9-d8b880aed69c
+
+	measure 'Valor Ganado' = COALESCE(CALCULATE(SUM(fact_oportunidades[valor_cierre]),KEEPFILTERS(fact_oportunidades[etapa]="Won")),0)
+		formatString: #,0.00
+		lineageTag: e0df81c4-50f4-40f4-86ae-d2f396cfbea4
+
+	measure 'Tasa Ganancia Cerradas' = DIVIDE([Ganadas],[Cerradas])
+		formatString: 0.00%
+		lineageTag: a44dc8bc-cfe9-42e0-a3ae-dc0044c25edd
+
+	measure 'Ganadas Sobre Total' = DIVIDE([Ganadas],[Oportunidades])
+		formatString: 0.00%
+		lineageTag: d66a3a79-0f48-4b73-ad1c-aba524d693fa
+
+	measure 'Valor Medio Ganado' = DIVIDE([Valor Ganado],[Ganadas])
+		formatString: #,0.00
+		lineageTag: c11bbb05-e497-4b2c-8262-42de4e7b6b82
+
+	column oportunidad_id
+		dataType: string
+		lineageTag: 163d8420-b575-4095-b796-3760f28b516f
+		summarizeBy: none
+		sourceColumn: oportunidad_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column cuenta_key
+		dataType: string
+		isHidden
+		lineageTag: 1cb0e5b4-fad2-4815-8194-09ceb15c745b
+		summarizeBy: none
+		sourceColumn: cuenta_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_key
+		dataType: string
+		isHidden
+		lineageTag: 4d506e9c-8d08-4f92-9cf9-5c641336b093
+		summarizeBy: none
+		sourceColumn: producto_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column asesor_key
+		dataType: string
+		isHidden
+		lineageTag: 3fd4b5a6-588a-4598-85d9-57ae73049b6c
+		summarizeBy: none
+		sourceColumn: asesor_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column etapa
+		dataType: string
+		lineageTag: 94f61e9d-97a5-4551-90ae-1db3c46da2a6
+		summarizeBy: none
+		sourceColumn: etapa
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_inicio_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d14898aa-e3b8-4020-807c-c0ab4256e952
+		summarizeBy: none
+		sourceColumn: fecha_inicio_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_cierre_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: eb8eea00-c01d-44c2-8264-381df1dec825
+		summarizeBy: none
+		sourceColumn: fecha_cierre_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_inicio
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 06867165-e80f-4e96-9d7e-ea6e9fbabea3
+		summarizeBy: none
+		sourceColumn: fecha_inicio
+
+		variation Variación
+			isDefault
+			relationship: 3c36f736-774b-42ac-80e9-9d25ec45bc8d
+			defaultHierarchy: LocalDateTable_0d48abd6-bb58-4202-8af7-a692f7b6ae5a.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_cierre
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a947eb6c-45eb-4f24-a41e-fd53274d6991
+		summarizeBy: none
+		sourceColumn: fecha_cierre
+
+		variation Variación
+			isDefault
+			relationship: e6e89624-ec74-4d09-89a6-6ba6d8558e8f
+			defaultHierarchy: LocalDateTable_017740f6-8fbe-4010-ac5e-82ebac02c80d.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column valor_cierre
+		dataType: double
+		lineageTag: 1dab353d-127b-448d-9f59-38a36cac2a30
+		summarizeBy: sum
+		sourceColumn: valor_cierre
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column es_ganada
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 40c9e720-c292-4435-90e4-8c43fefb7f69
+		summarizeBy: none
+		sourceColumn: es_ganada
+
+		annotation SummarizationSetBy = Automatic
+
+	column es_cerrada
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: bb21f909-521c-4e7d-bfcf-37174c2d7e64
+		summarizeBy: none
+		sourceColumn: es_cerrada
+
+		annotation SummarizationSetBy = Automatic
+
+	column es_abierta
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 0a647817-fb9d-4e2a-868f-b5ee264715a3
+		summarizeBy: none
+		sourceColumn: es_abierta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_oportunidades = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("127.0.0.1:55433", "p1_crm_b2b"),
+				    bi_p1_fact_oportunidades = Origen{[Schema="bi_p1",Item="fact_oportunidades"]}[Data]
+				in
+				    bi_p1_fact_oportunidades
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,169 @@
+{
+  "version": "modelo_dimensional_v1",
+  "delivery_id": "de75201d1a9c98e71e0a40e37c745ea1afa5b4c827e08d241b3da6d993df34b7",
+  "snapshot_crm_sha256": "584f3f6708ce096951c2c285b4ab61f1857e984797d2b6ba7df9b93c9c1e1113",
+  "ddl_sha256": "5347fd5cf8d810e688fd92c741e5060fec6c3cd99fe329e054a84fefb7fa4d60",
+  "grano_hecho": "Una oportunidad",
+  "cuenta_desconocida": {
+    "clave": "__CUENTA_NO_IDENTIFICADA__",
+    "naturaleza": "miembro técnico; no imputa una empresa"
+  },
+  "relaciones": [
+    {
+      "dimension": "dim_cuenta",
+      "columna_dimension": "cuenta_key",
+      "hecho": "fact_oportunidades",
+      "columna_hecho": "cuenta_key",
+      "cardinalidad": "1:*",
+      "activa": true,
+      "direccion": "dimension_a_hecho"
+    },
+    {
+      "dimension": "dim_producto",
+      "columna_dimension": "producto_key",
+      "hecho": "fact_oportunidades",
+      "columna_hecho": "producto_key",
+      "cardinalidad": "1:*",
+      "activa": true,
+      "direccion": "dimension_a_hecho"
+    },
+    {
+      "dimension": "dim_asesor",
+      "columna_dimension": "asesor_key",
+      "hecho": "fact_oportunidades",
+      "columna_hecho": "asesor_key",
+      "cardinalidad": "1:*",
+      "activa": true,
+      "direccion": "dimension_a_hecho"
+    },
+    {
+      "dimension": "dim_fecha_inicio",
+      "columna_dimension": "fecha_key",
+      "hecho": "fact_oportunidades",
+      "columna_hecho": "fecha_inicio_key",
+      "cardinalidad": "1:*",
+      "activa": true,
+      "direccion": "dimension_a_hecho"
+    },
+    {
+      "dimension": "dim_fecha_cierre",
+      "columna_dimension": "fecha_key",
+      "hecho": "fact_oportunidades",
+      "columna_hecho": "fecha_cierre_key",
+      "cardinalidad": "1:*",
+      "activa": true,
+      "direccion": "dimension_a_hecho"
+    }
+  ],
+  "formato": {
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "line_terminator": "LF"
+  },
+  "archivos": [
+    {
+      "archivo": "dim_cuenta.csv",
+      "filas": 86,
+      "columnas": [
+        "cuenta_key",
+        "cuenta",
+        "sector",
+        "anio_fundacion",
+        "ingreso_anual_cuenta_millones_usd",
+        "empleados",
+        "sede_cuenta",
+        "matriz",
+        "cuenta_identificada"
+      ],
+      "clave": "cuenta_key",
+      "sha256": "678abde0115360535769a0b9956934e34fd237219eb779ea3f8909aa7fd1350b"
+    },
+    {
+      "archivo": "dim_producto.csv",
+      "filas": 7,
+      "columnas": [
+        "producto_key",
+        "producto",
+        "serie",
+        "precio_referencia"
+      ],
+      "clave": "producto_key",
+      "sha256": "0b7ef71b16d53acb96f5ed18c4056ec731a76c4d9dbd589f9ea5690e17c8b7be"
+    },
+    {
+      "archivo": "dim_asesor.csv",
+      "filas": 35,
+      "columnas": [
+        "asesor_key",
+        "asesor",
+        "gerente",
+        "oficina"
+      ],
+      "clave": "asesor_key",
+      "sha256": "53817bbe033e41b0342b4e6736949ee25df14f9cc31f20f4a5eb31e8d5d105eb"
+    },
+    {
+      "archivo": "dim_fecha_inicio.csv",
+      "filas": 731,
+      "columnas": [
+        "fecha_key",
+        "fecha",
+        "anio",
+        "trimestre",
+        "mes",
+        "dia",
+        "mes_nombre",
+        "anio_mes",
+        "anio_mes_key"
+      ],
+      "clave": "fecha_key",
+      "sha256": "1ce273644bec07b08f4fdffeb738308ffa7d31ae0e73fb90600b44b437827b88"
+    },
+    {
+      "archivo": "dim_fecha_cierre.csv",
+      "filas": 731,
+      "columnas": [
+        "fecha_key",
+        "fecha",
+        "anio",
+        "trimestre",
+        "mes",
+        "dia",
+        "mes_nombre",
+        "anio_mes",
+        "anio_mes_key"
+      ],
+      "clave": "fecha_key",
+      "sha256": "1ce273644bec07b08f4fdffeb738308ffa7d31ae0e73fb90600b44b437827b88"
+    },
+    {
+      "archivo": "fact_oportunidades.csv",
+      "filas": 8800,
+      "columnas": [
+        "oportunidad_id",
+        "cuenta_key",
+        "producto_key",
+        "asesor_key",
+        "etapa",
+        "fecha_inicio_key",
+        "fecha_cierre_key",
+        "fecha_inicio",
+        "fecha_cierre",
+        "valor_cierre",
+        "es_ganada",
+        "es_cerrada",
+        "es_abierta"
+      ],
+      "clave": "oportunidad_id",
+      "sha256": "63af00268220b1743d15d2fd88ce3516cbe949815bc7e1f10a2d46656a94079b"
+    }
+  ],
+  "estado_power_bi": "Modelo fuente preparado; relaciones, DAX y PBIX pendientes de implementación en aplicación",
+  "fechas": {
+    "inicio": "2016-01-01",
+    "fin": "2017-12-31",
+    "dias_por_rol": 731,
+    "ausencia_en_hecho": "NULL"
+  },
+  "unidad_valor_cierre": "unidades de la fuente; moneda sin confirmación expresa"
+}

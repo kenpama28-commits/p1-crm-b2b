@@ -1,0 +1,40 @@
+relationship ae87a8fa-64b2-4511-8a6c-2acda7f94d9c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_fecha_inicio.fecha
+	toColumn: LocalDateTable_479af626-6e0a-45bd-a886-e5369e86b05f.Date
+
+relationship 935b2627-35c6-4fad-a08f-af167e2177b6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_fecha_cierre.fecha
+	toColumn: LocalDateTable_b82dbb78-232d-4709-8732-8946e68d05cc.Date
+
+relationship 3c36f736-774b-42ac-80e9-9d25ec45bc8d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_oportunidades.fecha_inicio
+	toColumn: LocalDateTable_0d48abd6-bb58-4202-8af7-a692f7b6ae5a.Date
+
+relationship e6e89624-ec74-4d09-89a6-6ba6d8558e8f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_oportunidades.fecha_cierre
+	toColumn: LocalDateTable_017740f6-8fbe-4010-ac5e-82ebac02c80d.Date
+
+relationship e3013f3e-bb55-a432-e25d-eab0c4bee9dc
+	fromColumn: fact_oportunidades.cuenta_key
+	toColumn: dim_cuenta.cuenta_key
+
+relationship c54dc928-2b0f-9e67-847b-0670218d9ebe
+	fromColumn: fact_oportunidades.producto_key
+	toColumn: dim_producto.producto_key
+
+relationship a2f5f1a4-31eb-356d-1161-b7c7c3ffc70d
+	fromColumn: fact_oportunidades.asesor_key
+	toColumn: dim_asesor.asesor_key
+
+relationship 8e3d694a-70cd-f009-f2a2-add94c4dedf1
+	fromColumn: fact_oportunidades.fecha_inicio_key
+	toColumn: dim_fecha_inicio.fecha_key
+
+relationship fe332aa7-5bdd-f400-6485-57127e60e247
+	fromColumn: fact_oportunidades.fecha_cierre_key
+	toColumn: dim_fecha_cierre.fecha_key
+

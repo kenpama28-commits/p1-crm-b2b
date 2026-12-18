@@ -1,0 +1,183 @@
+{
+  "evidence_type": "local",
+  "validation": "Microsoft public JSON schemas; Draft 7",
+  "files": 35,
+  "passed": 35,
+  "results": [
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\page.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_footer\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_header\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_interpretation\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_0\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_1\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_2\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_kpi_3\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_month\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_office\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_product\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_scope\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\close_subtitle\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\monthly_value\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\564c792289025b38bce5\\visuals\\quarter_results\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\page.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\ad9c96bf5571da0de22e\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\be0a07fbd08ae2206e39\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\filter_office\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\filter_product\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\filter_sector\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_result_0\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_result_1\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_result_2\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_summary_1\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_summary_2\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\kpi_summary_3\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\office_value\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\product_value\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\summary_footer\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\summary_interpretation\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\e6a92596c6be5ccb98eb\\visuals\\summary_subtitle\\visual.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\pages\\pages.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\report.json",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "file": "powerbi\\P1_Control_Comercial_B2B.Report\\definition\\version.json",
+      "passed": true,
+      "errors": []
+    }
+  ]
+}

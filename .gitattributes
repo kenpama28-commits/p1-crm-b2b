@@ -1,0 +1,7 @@
+# Evita conversiones de fin de línea en CSV, manifiestos y evidencias con SHA-256.
+* -text
+*.pbix binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.jpg binary

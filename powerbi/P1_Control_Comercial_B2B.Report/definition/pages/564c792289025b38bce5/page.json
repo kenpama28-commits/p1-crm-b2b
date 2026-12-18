@@ -1,0 +1,289 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "564c792289025b38bce5",
+  "displayName": "Cierres y evolución",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F2F5F8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "monthly_value",
+      "target": "close_month",
+      "type": "DataFilter"
+    },
+    {
+      "source": "monthly_value",
+      "target": "close_product",
+      "type": "DataFilter"
+    },
+    {
+      "source": "monthly_value",
+      "target": "close_office",
+      "type": "DataFilter"
+    },
+    {
+      "source": "monthly_value",
+      "target": "close_kpi_0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "monthly_value",
+      "target": "close_kpi_1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "monthly_value",
+      "target": "close_kpi_2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "monthly_value",
+      "target": "close_kpi_3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "monthly_value",
+      "target": "quarter_results",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "close_month",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "close_product",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "close_office",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "close_kpi_0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "close_kpi_1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "close_kpi_2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "close_kpi_3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "quarter_results",
+      "target": "monthly_value",
+      "type": "DataFilter"
+    }
+  ],
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "daa4267334b152a394f4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_fecha_cierre"
+              }
+            },
+            "Property": "anio"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dim_fecha_cierre",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "d"
+                          }
+                        },
+                        "Property": "anio"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2017L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "1233b5fa8bcd5bd5aa96",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_fecha_cierre"
+              }
+            },
+            "Property": "mes"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dim_fecha_cierre",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "d"
+                          }
+                        },
+                        "Property": "mes"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "3L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "4L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "5L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "6L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "7L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "8L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "9L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "10L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "11L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "12L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+table dim_asesor
+	lineageTag: faf182d9-2b4b-47f4-bb3b-14760967253a
+
+	column asesor_key
+		dataType: string
+		isHidden
+		lineageTag: 06daa6dd-6a6c-45ef-9e93-ae8666fa70e9
+		summarizeBy: none
+		sourceColumn: asesor_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column asesor
+		dataType: string
+		lineageTag: 910e7189-ad19-412e-9591-032c9ab7584c
+		summarizeBy: none
+		sourceColumn: asesor
+
+		annotation SummarizationSetBy = Automatic
+
+	column gerente
+		dataType: string
+		lineageTag: 3ec77eb1-c380-482a-99e8-de55927d69da
+		summarizeBy: none
+		sourceColumn: gerente
+
+		annotation SummarizationSetBy = Automatic
+
+	column oficina
+		dataType: string
+		lineageTag: f6884834-2a07-4e4f-9001-bbee3973c840
+		summarizeBy: none
+		sourceColumn: oficina
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_asesor = m
+		mode: import
+		source =
+				let
+				    Origen = PostgreSQL.Database("127.0.0.1:55433", "p1_crm_b2b"),
+				    bi_p1_dim_asesor = Origen{[Schema="bi_p1",Item="dim_asesor"]}[Data]
+				in
+				    bi_p1_dim_asesor
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

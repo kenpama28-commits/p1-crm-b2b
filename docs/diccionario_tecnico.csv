@@ -1,0 +1,49 @@
+tabla,campo,tipo_power_bi,rol,origen,descripcion,unidad,vacios_observados
+dim_asesor,asesor_key,string,PK dimensión,sales_teams.sales_agent,Sales agent,,0
+dim_asesor,asesor,string,Atributo,sales_teams.sales_agent,Sales agent,,0
+dim_asesor,gerente,string,Atributo,sales_teams.manager,Respective sales manager,,0
+dim_asesor,oficina,string,Atributo,sales_teams.regional_office,Regional office,,0
+dim_cuenta,cuenta_key,string,PK dimensión,accounts.account,Company name,,0
+dim_cuenta,cuenta,string,Atributo,accounts.account,Company name,,0
+dim_cuenta,sector,string,Atributo,accounts.sector,Industry,,1
+dim_cuenta,anio_fundacion,int64,Atributo,accounts.year_established,Year Established,,1
+dim_cuenta,ingreso_anual_cuenta_millones_usd,double,Atributo,accounts.revenue,Annual revenue (in millions of USD),"Millones de USD; atributo de cuenta, no valor ganado",1
+dim_cuenta,empleados,int64,Atributo,accounts.employees,Number of employees,,1
+dim_cuenta,sede_cuenta,string,Atributo,accounts.office_location,Headquarters,,1
+dim_cuenta,matriz,string,Atributo,accounts.subsidiary_of,Parent company,,71
+dim_cuenta,cuenta_identificada,boolean,Atributo,Derivado,Distingue las 85 cuentas de origen del miembro técnico desconocido.,,0
+dim_fecha_cierre,fecha_key,int64,PK dimensión,Derivado,Clave diaria YYYYMMDD; única por calendario.,,0
+dim_fecha_cierre,fecha,dateTime,Atributo,Derivado,Fecha natural sin hora.,,0
+dim_fecha_cierre,anio,int64,Atributo,Derivado,Año natural.,,0
+dim_fecha_cierre,trimestre,int64,Atributo,Derivado,"Trimestre natural, de 1 a 4.",,0
+dim_fecha_cierre,mes,int64,Atributo,Derivado,"Mes natural, de 1 a 12.",,0
+dim_fecha_cierre,dia,int64,Atributo,Derivado,Día del mes.,,0
+dim_fecha_cierre,mes_nombre,string,Atributo,Derivado,Nombre de mes en español; ordenado por mes.,,0
+dim_fecha_cierre,anio_mes,string,Atributo,Derivado,Periodo YYYY-MM; ordenado por anio_mes_key.,,0
+dim_fecha_cierre,anio_mes_key,int64,PK dimensión,Derivado,Clave de periodo YYYYMM.,,0
+dim_fecha_inicio,fecha_key,int64,PK dimensión,Derivado,Clave diaria YYYYMMDD; única por calendario.,,0
+dim_fecha_inicio,fecha,dateTime,Atributo,Derivado,Fecha natural sin hora.,,0
+dim_fecha_inicio,anio,int64,Atributo,Derivado,Año natural.,,0
+dim_fecha_inicio,trimestre,int64,Atributo,Derivado,"Trimestre natural, de 1 a 4.",,0
+dim_fecha_inicio,mes,int64,Atributo,Derivado,"Mes natural, de 1 a 12.",,0
+dim_fecha_inicio,dia,int64,Atributo,Derivado,Día del mes.,,0
+dim_fecha_inicio,mes_nombre,string,Atributo,Derivado,Nombre de mes en español; ordenado por mes.,,0
+dim_fecha_inicio,anio_mes,string,Atributo,Derivado,Periodo YYYY-MM; ordenado por anio_mes_key.,,0
+dim_fecha_inicio,anio_mes_key,int64,PK dimensión,Derivado,Clave de periodo YYYYMM.,,0
+dim_producto,producto_key,string,PK dimensión,products.product,Product name,,0
+dim_producto,producto,string,Atributo,products.product,Product name,,0
+dim_producto,serie,string,Atributo,products.series,Product series,,0
+dim_producto,precio_referencia,double,Atributo,products.sales_price,Suggested retail price,Unidades de la fuente; moneda no confirmada,0
+fact_oportunidades,oportunidad_id,string,PK: una oportunidad,sales_pipeline.opportunity_id,Unique identifier,,0
+fact_oportunidades,cuenta_key,string,FK dimensión,sales_pipeline.account,Company name,,0
+fact_oportunidades,producto_key,string,FK dimensión,sales_pipeline.product,Product name,,0
+fact_oportunidades,asesor_key,string,FK dimensión,sales_pipeline.sales_agent,Sales agent ,,0
+fact_oportunidades,etapa,string,Atributo,sales_pipeline.deal_stage,Sales pipeline stage (Prospecting > Engaging > Won / Lost),,0
+fact_oportunidades,fecha_inicio_key,int64,FK dimensión,Derivado,Clave YYYYMMDD del inicio; NULL si no está registrado.,,500
+fact_oportunidades,fecha_cierre_key,int64,FK dimensión,Derivado,Clave YYYYMMDD del cierre; NULL si no está registrado.,,2089
+fact_oportunidades,fecha_inicio,dateTime,Atributo,sales_pipeline.engage_date,"Date in which the ""Engaging"" deal stage was initiated",,500
+fact_oportunidades,fecha_cierre,dateTime,Atributo,sales_pipeline.close_date,"Date in which the deal was ""Won"" or ""Lost""",,2089
+fact_oportunidades,valor_cierre,double,Atributo,sales_pipeline.close_value,Revenue from the deal,Unidades de la fuente; moneda no confirmada,2089
+fact_oportunidades,es_ganada,boolean,Atributo,Derivado,Verdadero cuando etapa = Won.,,0
+fact_oportunidades,es_cerrada,boolean,Atributo,Derivado,Verdadero cuando etapa es Won o Lost.,,0
+fact_oportunidades,es_abierta,boolean,Atributo,Derivado,Verdadero cuando etapa es Prospecting o Engaging.,,0

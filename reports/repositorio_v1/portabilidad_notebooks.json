@@ -1,0 +1,45 @@
+{
+  "evidence_type": "local_portability_test",
+  "method": "Fresh Jupyter kernel per notebook; working directory is a public-files-only copy. Private infrastructure, environment and Power BI cache excluded. The interpreter is the existing project environment.",
+  "notebooks": [
+    {
+      "notebook": "01_explorar_fuente.ipynb",
+      "code_cells": 6,
+      "passed": true,
+      "seconds": 7.12
+    },
+    {
+      "notebook": "02_validar_estructura_claves_vacios.ipynb",
+      "code_cells": 7,
+      "passed": true,
+      "seconds": 5.24
+    },
+    {
+      "notebook": "03_validar_tipos_fechas_referencias.ipynb",
+      "code_cells": 9,
+      "passed": true,
+      "seconds": 5.42
+    },
+    {
+      "notebook": "04_reglas_y_ensayo_depuracion.ipynb",
+      "code_cells": 7,
+      "passed": true,
+      "seconds": 4.88
+    },
+    {
+      "notebook": "05_generar_capa_depurada.ipynb",
+      "code_cells": 8,
+      "passed": true,
+      "seconds": 5.28
+    },
+    {
+      "notebook": "09_validacion_informe_power_bi.ipynb",
+      "code_cells": 5,
+      "passed": true,
+      "seconds": 5.61
+    }
+  ],
+  "postgresql_recreated": false,
+  "powerbi_refreshed": false,
+  "limits": "No reinstall on another machine and no fresh PostgreSQL run; environment and native application installation are separate prerequisites."
+}

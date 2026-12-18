@@ -1,0 +1,146 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "e6a92596c6be5ccb98eb",
+  "displayName": "Resumen comercial",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F2F5F8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "product_value",
+      "target": "filter_product",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "filter_office",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "filter_sector",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "ad9c96bf5571da0de22e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "kpi_summary_1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "kpi_summary_2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "kpi_summary_3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "kpi_result_0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "kpi_result_1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "kpi_result_2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "product_value",
+      "target": "office_value",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "filter_product",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "filter_office",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "filter_sector",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "ad9c96bf5571da0de22e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "kpi_summary_1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "kpi_summary_2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "kpi_summary_3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "kpi_result_0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "kpi_result_1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "kpi_result_2",
+      "type": "DataFilter"
+    },
+    {
+      "source": "office_value",
+      "target": "product_value",
+      "type": "DataFilter"
+    }
+  ]
+}

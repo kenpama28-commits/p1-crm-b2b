@@ -1,0 +1,21 @@
+{
+  "evidence_type": "local_with_desktop_observation",
+  "pages": [
+    {
+      "name": "Resumen comercial",
+      "id": "e6a92596c6be5ccb98eb",
+      "visual_count": 16
+    },
+    {
+      "name": "Cierres y evolución",
+      "id": "564c792289025b38bce5",
+      "visual_count": 14
+    }
+  ],
+  "baseline_pbix_preserved": true,
+  "currency": "source_units_unconfirmed",
+  "coverage": "closure March–December 2017; overview all opportunities",
+  "render_validation": "completed: baseline, product GTX Pro, June 2017, total closures and Q2 2017",
+  "pbix_saved": true,
+  "pbix_sha256": "cf62231fe718de2f9e5a3dab937e278cc4c04b658b86d1987578fa0a9c162530"
+}

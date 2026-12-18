@@ -1,0 +1,100 @@
+{
+  "dataset_version": "crm_b2b_v1",
+  "delivery_id": "de75201d1a9c98e71e0a40e37c745ea1afa5b4c827e08d241b3da6d993df34b7",
+  "schema": "crm_p1",
+  "schema_version": 1,
+  "conciliacion": [
+    {
+      "tabla": "accounts",
+      "filas_csv": 85,
+      "filas_sql": 85,
+      "coincide": true
+    },
+    {
+      "tabla": "products",
+      "filas_csv": 7,
+      "filas_sql": 7,
+      "coincide": true
+    },
+    {
+      "tabla": "sales_teams",
+      "filas_csv": 35,
+      "filas_sql": 35,
+      "coincide": true
+    },
+    {
+      "tabla": "opportunities",
+      "filas_csv": 8800,
+      "filas_sql": 8800,
+      "coincide": true
+    },
+    {
+      "tabla": "source_fields",
+      "filas_csv": 21,
+      "filas_sql": 21,
+      "coincide": true
+    }
+  ],
+  "snapshot_sha256": "584f3f6708ce096951c2c285b4ab61f1857e984797d2b6ba7df9b93c9c1e1113",
+  "dos_cargas_identicas": true,
+  "registro_entrega_unico": true,
+  "valor_won_csv": "10005534",
+  "valor_won_sql": "10005534.00",
+  "unidad": "unidad de fuente sin moneda confirmada",
+  "ausencias_csv": [
+    1425,
+    500,
+    2089,
+    2089
+  ],
+  "nulls_sql": [
+    1425,
+    500,
+    2089,
+    2089
+  ],
+  "referencias_huerfanas": [
+    0,
+    0,
+    0
+  ],
+  "pruebas_restricciones_y_rollback": [
+    {
+      "prueba": "PK repetida",
+      "sqlstate_esperado": "23505",
+      "sqlstate_obtenido": "23505",
+      "correcto": true
+    },
+    {
+      "prueba": "FK producto",
+      "sqlstate_esperado": "23503",
+      "sqlstate_obtenido": "23503",
+      "correcto": true
+    },
+    {
+      "prueba": "Cronologia",
+      "sqlstate_esperado": "23514",
+      "sqlstate_obtenido": "23514",
+      "correcto": true
+    },
+    {
+      "prueba": "Importe negativo",
+      "sqlstate_esperado": "23514",
+      "sqlstate_obtenido": "23514",
+      "correcto": true
+    },
+    {
+      "prueba": "FK matriz diferida",
+      "sqlstate_esperado": "23503",
+      "sqlstate_obtenido": "23503",
+      "correcto": true
+    },
+    {
+      "prueba": "Rollback conserva snapshot",
+      "sqlstate_esperado": "23503",
+      "sqlstate_obtenido": "23503",
+      "correcto": true
+    }
+  ],
+  "rol_lectura_verificado": true
+}

@@ -1,0 +1,1335 @@
+{
+  "evidence_type": "local_snapshot_and_recorded_desktop_observation",
+  "control_count": 260,
+  "passed": 260,
+  "pages": [
+    {
+      "pagina": "Cierres y evolución",
+      "visuales": 14,
+      "ancho": 1600,
+      "alto": 900
+    },
+    {
+      "pagina": "Resumen comercial",
+      "visuales": 16,
+      "ancho": 1600,
+      "alto": 900
+    }
+  ],
+  "baseline": {
+    "oportunidades": 8800,
+    "ganadas": 4238,
+    "perdidas": 2473,
+    "abiertas": 2089,
+    "valor_ganado": 10005534.0,
+    "tasa_ganancia_cerradas_pct": 63.15,
+    "valor_medio_ganado": 2360.91
+  },
+  "controls": [
+    {
+      "control": "Resumen SQL: oportunidades",
+      "resultado": true,
+      "detalle": "8800"
+    },
+    {
+      "control": "Resumen SQL: ganadas",
+      "resultado": true,
+      "detalle": "4238"
+    },
+    {
+      "control": "Resumen SQL: perdidas",
+      "resultado": true,
+      "detalle": "2473"
+    },
+    {
+      "control": "Resumen SQL: abiertas",
+      "resultado": true,
+      "detalle": "2089"
+    },
+    {
+      "control": "Resumen SQL: valor_ganado",
+      "resultado": true,
+      "detalle": "10005534.0"
+    },
+    {
+      "control": "Resumen SQL: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "63.15"
+    },
+    {
+      "control": "Resumen SQL: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "2360.91"
+    },
+    {
+      "control": "Conservación de estados",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Producto GTX Pro: oportunidades",
+      "resultado": true,
+      "detalle": "1480"
+    },
+    {
+      "control": "Producto GTX Pro: ganadas",
+      "resultado": true,
+      "detalle": "729"
+    },
+    {
+      "control": "Producto GTX Pro: perdidas",
+      "resultado": true,
+      "detalle": "418"
+    },
+    {
+      "control": "Producto GTX Pro: abiertas",
+      "resultado": true,
+      "detalle": "333"
+    },
+    {
+      "control": "Producto GTX Pro: valor_ganado",
+      "resultado": true,
+      "detalle": "3510578.0"
+    },
+    {
+      "control": "Producto GTX Pro: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "63.56"
+    },
+    {
+      "control": "Producto GTX Pro: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "4815.61"
+    },
+    {
+      "control": "Producto GTX Plus Pro: oportunidades",
+      "resultado": true,
+      "detalle": "968"
+    },
+    {
+      "control": "Producto GTX Plus Pro: ganadas",
+      "resultado": true,
+      "detalle": "479"
+    },
+    {
+      "control": "Producto GTX Plus Pro: perdidas",
+      "resultado": true,
+      "detalle": "266"
+    },
+    {
+      "control": "Producto GTX Plus Pro: abiertas",
+      "resultado": true,
+      "detalle": "223"
+    },
+    {
+      "control": "Producto GTX Plus Pro: valor_ganado",
+      "resultado": true,
+      "detalle": "2629651.0"
+    },
+    {
+      "control": "Producto GTX Plus Pro: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "64.3"
+    },
+    {
+      "control": "Producto GTX Plus Pro: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "5489.88"
+    },
+    {
+      "control": "Producto MG Advanced: oportunidades",
+      "resultado": true,
+      "detalle": "1412"
+    },
+    {
+      "control": "Producto MG Advanced: ganadas",
+      "resultado": true,
+      "detalle": "654"
+    },
+    {
+      "control": "Producto MG Advanced: perdidas",
+      "resultado": true,
+      "detalle": "430"
+    },
+    {
+      "control": "Producto MG Advanced: abiertas",
+      "resultado": true,
+      "detalle": "328"
+    },
+    {
+      "control": "Producto MG Advanced: valor_ganado",
+      "resultado": true,
+      "detalle": "2216387.0"
+    },
+    {
+      "control": "Producto MG Advanced: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "60.33"
+    },
+    {
+      "control": "Producto MG Advanced: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "3388.97"
+    },
+    {
+      "control": "Producto GTX Plus Basic: oportunidades",
+      "resultado": true,
+      "detalle": "1383"
+    },
+    {
+      "control": "Producto GTX Plus Basic: ganadas",
+      "resultado": true,
+      "detalle": "653"
+    },
+    {
+      "control": "Producto GTX Plus Basic: perdidas",
+      "resultado": true,
+      "detalle": "398"
+    },
+    {
+      "control": "Producto GTX Plus Basic: abiertas",
+      "resultado": true,
+      "detalle": "332"
+    },
+    {
+      "control": "Producto GTX Plus Basic: valor_ganado",
+      "resultado": true,
+      "detalle": "705275.0"
+    },
+    {
+      "control": "Producto GTX Plus Basic: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "62.13"
+    },
+    {
+      "control": "Producto GTX Plus Basic: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "1080.05"
+    },
+    {
+      "control": "Producto GTX Basic: oportunidades",
+      "resultado": true,
+      "detalle": "1866"
+    },
+    {
+      "control": "Producto GTX Basic: ganadas",
+      "resultado": true,
+      "detalle": "915"
+    },
+    {
+      "control": "Producto GTX Basic: perdidas",
+      "resultado": true,
+      "detalle": "521"
+    },
+    {
+      "control": "Producto GTX Basic: abiertas",
+      "resultado": true,
+      "detalle": "430"
+    },
+    {
+      "control": "Producto GTX Basic: valor_ganado",
+      "resultado": true,
+      "detalle": "499263.0"
+    },
+    {
+      "control": "Producto GTX Basic: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "63.72"
+    },
+    {
+      "control": "Producto GTX Basic: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "545.64"
+    },
+    {
+      "control": "Producto GTK 500: oportunidades",
+      "resultado": true,
+      "detalle": "40"
+    },
+    {
+      "control": "Producto GTK 500: ganadas",
+      "resultado": true,
+      "detalle": "15"
+    },
+    {
+      "control": "Producto GTK 500: perdidas",
+      "resultado": true,
+      "detalle": "10"
+    },
+    {
+      "control": "Producto GTK 500: abiertas",
+      "resultado": true,
+      "detalle": "15"
+    },
+    {
+      "control": "Producto GTK 500: valor_ganado",
+      "resultado": true,
+      "detalle": "400612.0"
+    },
+    {
+      "control": "Producto GTK 500: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "60.0"
+    },
+    {
+      "control": "Producto GTK 500: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "26707.47"
+    },
+    {
+      "control": "Producto MG Special: oportunidades",
+      "resultado": true,
+      "detalle": "1651"
+    },
+    {
+      "control": "Producto MG Special: ganadas",
+      "resultado": true,
+      "detalle": "793"
+    },
+    {
+      "control": "Producto MG Special: perdidas",
+      "resultado": true,
+      "detalle": "430"
+    },
+    {
+      "control": "Producto MG Special: abiertas",
+      "resultado": true,
+      "detalle": "428"
+    },
+    {
+      "control": "Producto MG Special: valor_ganado",
+      "resultado": true,
+      "detalle": "43768.0"
+    },
+    {
+      "control": "Producto MG Special: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "64.84"
+    },
+    {
+      "control": "Producto MG Special: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "55.19"
+    },
+    {
+      "control": "Desktop Resumen sin filtros: oportunidades",
+      "resultado": true,
+      "detalle": "8800"
+    },
+    {
+      "control": "Desktop Resumen sin filtros: ganadas",
+      "resultado": true,
+      "detalle": "4238"
+    },
+    {
+      "control": "Desktop Resumen sin filtros: perdidas",
+      "resultado": true,
+      "detalle": "2473"
+    },
+    {
+      "control": "Desktop Resumen sin filtros: abiertas",
+      "resultado": true,
+      "detalle": "2089"
+    },
+    {
+      "control": "Desktop Resumen sin filtros: valor_ganado",
+      "resultado": true,
+      "detalle": "10005534.0"
+    },
+    {
+      "control": "Desktop Resumen sin filtros: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "63.15"
+    },
+    {
+      "control": "Desktop Resumen sin filtros: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "2360.91"
+    },
+    {
+      "control": "Desktop Resumen: GTX Pro: oportunidades",
+      "resultado": true,
+      "detalle": "1480"
+    },
+    {
+      "control": "Desktop Resumen: GTX Pro: ganadas",
+      "resultado": true,
+      "detalle": "729"
+    },
+    {
+      "control": "Desktop Resumen: GTX Pro: perdidas",
+      "resultado": true,
+      "detalle": "418"
+    },
+    {
+      "control": "Desktop Resumen: GTX Pro: abiertas",
+      "resultado": true,
+      "detalle": "333"
+    },
+    {
+      "control": "Desktop Resumen: GTX Pro: valor_ganado",
+      "resultado": true,
+      "detalle": "3510578.0"
+    },
+    {
+      "control": "Desktop Resumen: GTX Pro: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "63.56"
+    },
+    {
+      "control": "Desktop Resumen: GTX Pro: valor_medio_ganado",
+      "resultado": true,
+      "detalle": "4815.61"
+    },
+    {
+      "control": "Desktop Cierres: junio de 2017: ganadas",
+      "resultado": true,
+      "detalle": "531"
+    },
+    {
+      "control": "Desktop Cierres: junio de 2017: perdidas",
+      "resultado": true,
+      "detalle": "110"
+    },
+    {
+      "control": "Desktop Cierres: junio de 2017: valor_ganado",
+      "resultado": true,
+      "detalle": "1338466.0"
+    },
+    {
+      "control": "Desktop Cierres: junio de 2017: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "82.84"
+    },
+    {
+      "control": "Desktop Cierres: total 2017: ganadas",
+      "resultado": true,
+      "detalle": "4238"
+    },
+    {
+      "control": "Desktop Cierres: total 2017: perdidas",
+      "resultado": true,
+      "detalle": "2473"
+    },
+    {
+      "control": "Desktop Cierres: total 2017: valor_ganado",
+      "resultado": true,
+      "detalle": "10005534.0"
+    },
+    {
+      "control": "Desktop Cierres: total 2017: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "63.15"
+    },
+    {
+      "control": "Desktop Cierres: segundo trimestre 2017: ganadas",
+      "resultado": true,
+      "detalle": "1254"
+    },
+    {
+      "control": "Desktop Cierres: segundo trimestre 2017: perdidas",
+      "resultado": true,
+      "detalle": "778"
+    },
+    {
+      "control": "Desktop Cierres: segundo trimestre 2017: valor_ganado",
+      "resultado": true,
+      "detalle": "3086111.0"
+    },
+    {
+      "control": "Desktop Cierres: segundo trimestre 2017: tasa_ganancia_cerradas_pct",
+      "resultado": true,
+      "detalle": "61.71"
+    },
+    {
+      "control": "Cierres con fecha: 6.711",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Abiertas conservadas fuera del filtro de cierre",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_footer",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_header",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_interpretation",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Cerradas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_kpi_0",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Ganadas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_kpi_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_kpi_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Tasa Ganancia Cerradas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_kpi_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_fecha_cierre.anio_mes",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_month",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_asesor.oficina",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_producto.producto",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_scope",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites close_subtitle",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_fecha_cierre.anio_mes",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Ganadas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Perdidas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Tasa Ganancia Cerradas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_fecha_cierre.anio_mes",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_fecha_cierre.trimestre",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Ganadas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Perdidas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Tasa Ganancia Cerradas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / close_kpi_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / close_kpi_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / close_kpi_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / close_month",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / close_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / close_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_0 / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_1 / close_kpi_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_1 / close_kpi_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_1 / close_month",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_1 / close_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_1 / close_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_1 / monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_1 / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_2 / close_kpi_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_2 / close_month",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_2 / close_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_2 / close_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_2 / monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_2 / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_3 / close_month",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_3 / close_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_3 / close_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_3 / monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_kpi_3 / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_month / close_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_month / close_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_month / monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_month / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_office / close_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_office / monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_office / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_product / monthly_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación close_product / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación monthly_value / quarter_results",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Oportunidades",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites ad9c96bf5571da0de22e",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites be0a07fbd08ae2206e39",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_asesor.oficina",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites filter_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_producto.producto",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites filter_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_cuenta.sector",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites filter_sector",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites kpi_result_0",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Tasa Ganancia Cerradas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites kpi_result_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Medio Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites kpi_result_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Ganadas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Perdidas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Abiertas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_asesor.oficina",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Ganadas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Perdidas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Tasa Ganancia Cerradas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia dim_producto.producto",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Ganadas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Perdidas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Tasa Ganancia Cerradas",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Referencia fact_oportunidades.Valor Ganado",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites summary_footer",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites summary_interpretation",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Límites summary_subtitle",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / filter_office",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / filter_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / filter_sector",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / kpi_result_0",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / kpi_result_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / kpi_result_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación ad9c96bf5571da0de22e / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / filter_product",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / filter_sector",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / kpi_result_0",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / kpi_result_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / kpi_result_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_office / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / filter_sector",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / kpi_result_0",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / kpi_result_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / kpi_result_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_product / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / kpi_result_0",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / kpi_result_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / kpi_result_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación filter_sector / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_0 / kpi_result_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_0 / kpi_result_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_0 / kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_0 / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_0 / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_0 / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_0 / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_1 / kpi_result_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_1 / kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_1 / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_1 / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_1 / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_1 / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_2 / kpi_summary_1",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_2 / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_2 / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_2 / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_result_2 / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_1 / kpi_summary_2",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_1 / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_1 / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_1 / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_2 / kpi_summary_3",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_2 / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_2 / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_3 / office_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación kpi_summary_3 / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Separación office_value / product_value",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Resumen sin filtros temporales de página",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Dos páginas de presentación",
+      "resultado": true,
+      "detalle": ""
+    },
+    {
+      "control": "Esquemas oficiales PBIR",
+      "resultado": true,
+      "detalle": "35 archivos válidos"
+    }
+  ],
+  "limitations": [
+    "La conciliación corresponde a la copia importada, no a un refresco del origen.",
+    "La observación de Desktop registrada no sustituye una nueva inspección después de cambios manuales.",
+    "Las tasas sin denominador son no aplicables."
+  ]
+}

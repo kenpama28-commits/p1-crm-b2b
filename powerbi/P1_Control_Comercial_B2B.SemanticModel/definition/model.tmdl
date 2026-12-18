@@ -1,0 +1,28 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CO
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dim_cuenta","dim_producto","dim_asesor","dim_fecha_inicio","dim_fecha_cierre","fact_oportunidades"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table dim_cuenta
+ref table dim_producto
+ref table dim_asesor
+ref table dim_fecha_inicio
+ref table DateTableTemplate_9a5d97de-73d3-4a3e-98c4-7f5b0a001604
+ref table LocalDateTable_479af626-6e0a-45bd-a886-e5369e86b05f
+ref table dim_fecha_cierre
+ref table LocalDateTable_b82dbb78-232d-4709-8732-8946e68d05cc
+ref table fact_oportunidades
+ref table LocalDateTable_0d48abd6-bb58-4202-8af7-a692f7b6ae5a
+ref table LocalDateTable_017740f6-8fbe-4010-ac5e-82ebac02c80d
+
+ref cultureInfo es-ES
+

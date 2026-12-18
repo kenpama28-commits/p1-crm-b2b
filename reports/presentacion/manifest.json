@@ -1,0 +1,28 @@
+{
+  "evidence_type": "native_desktop_export",
+  "source": "Power BI Desktop PDF export; PNG pages rendered with Poppler",
+  "page_count": 2,
+  "user_filters": "none; closure page retains its documented coverage filter",
+  "files": [
+    {
+      "path": "reports/P1_Control_Comercial_B2B.pbix",
+      "bytes": 366694,
+      "sha256": "cf62231fe718de2f9e5a3dab937e278cc4c04b658b86d1987578fa0a9c162530"
+    },
+    {
+      "path": "reports/presentacion/P1_Control_Comercial_B2B.pdf",
+      "bytes": 221314,
+      "sha256": "35cc7d9d7fbeea2cd1036a719086dfd1e9fd5792768d61240aae28e29429934e"
+    },
+    {
+      "path": "docs/imagenes/01_resumen_comercial.png",
+      "bytes": 142488,
+      "sha256": "9091ead384b0cbfa2b315a6f878c5b542306ef3044d613f9edb4d19740032d1f"
+    },
+    {
+      "path": "docs/imagenes/02_cierres_evolucion.png",
+      "bytes": 166183,
+      "sha256": "901749da9c3d2b3fcc1535e093f8a02604bc84c50a334ba57bc13d26d4a10de1"
+    }
+  ]
+}
